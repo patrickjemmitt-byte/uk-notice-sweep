@@ -1,0 +1,46 @@
+name: Notice sweep
+
+on:
+  schedule:
+    # 04:23 UTC on weekdays. Monday picks up everything since Friday.
+    - cron: "23 4 * * 1-5"
+  workflow_dispatch:
+    inputs:
+      days:
+        description: "Days to look back (30 to test, 180 to backfill, 0 normal)"
+        default: "0"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: notice-sweep
+  cancel-in-progress: false
+
+jobs:
+  sweep:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Run sweep
+        env:
+          DAYS: ${{ inputs.days || '0' }}
+        run: python3 sweep.py --days "$DAYS"
+
+      - name: Save results
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          [ -d data ] || exit 0
+          git add data
+          git diff --cached --quiet && exit 0
+          git commit -m "Update notice sweep"
+          for i in 1 2 3; do
+            git push && exit 0
+            git fetch origin main
+            git rebase -X theirs origin/main
+          done
+          exit 1
