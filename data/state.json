@@ -1,19 +1,19 @@
 {
- "changes": 335,
+ "changes": 20,
  "counts_by_stage": {
-  "Awaiting award": 10,
-  "Awarded": 164,
+  "Awaiting award": 14,
+  "Awarded": 175,
   "Ended or cancelled": 15,
   "Open tender": 88,
   "Other": 1,
-  "Pipeline": 57
+  "Pipeline": 59
  },
  "error": "",
- "last_run": "2026-12-04T10:51:39+00:00",
- "last_success": "2026-12-04T10:51:39+00:00",
- "pages": 107,
- "releases_read": 10366,
+ "last_run": "2026-12-07T15:44:17+00:00",
+ "last_success": "2026-12-07T15:44:17+00:00",
+ "pages": 18,
+ "releases_read": 1768,
  "result": "ok",
- "tracked_total": 335,
- "window_from": "2026-11-04T10:51:39+00:00"
+ "tracked_total": 352,
+ "window_from": "2026-12-02T10:51:39+00:00"
 }
