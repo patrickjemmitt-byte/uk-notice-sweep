@@ -255,6 +255,61 @@
   "url": "https://www.find-tender.service.gov.uk/Notice/115534-2026",
   "value": null
  },
+ "ocds-h6vhtk-0458f7": {
+  "award_value": null,
+  "buyer": "YTL Construction (UK) Limited",
+  "categories": [
+   "Metering and data"
+  ],
+  "contract_end": "",
+  "contract_start": "",
+  "cpv": [
+   "50411100"
+  ],
+  "deadline": "",
+  "dynamic_market": false,
+  "engagement_deadline": "",
+  "first_seen": "2026-12-08T15:41:46+00:00",
+  "framework": true,
+  "future_notice_date": "",
+  "history": {
+   "116167-2026": [
+    "",
+    "2026-12-08T14:45:06Z"
+   ]
+  },
+  "last_changed": "2026-12-08T15:41:46+00:00",
+  "match": "title or CPV",
+  "matched": [
+   "CPV 50411100",
+   "smart meter",
+   "metering",
+   "water meters"
+  ],
+  "notice_date": "2026-12-08T14:45:06Z",
+  "notice_id": "116167-2026",
+  "notice_type": "",
+  "ocid": "ocds-h6vhtk-0458f7",
+  "region": "UKK",
+  "summary": "This Framework Agreement is for the provision of suitably qualified and experienced personnel to undertake surveying and installation services for AMI & standard Mechanical water meters. The suppliers on this Agreement will provide personnel that will assist the Wessex Water Services Limited smart metering programme to survey and install water meters across the Wessex Water region The Framework Agreement is made up of 3no roles (Survey & Fit Technicians, Triage Technicians and Surveyors), that is split into 3no Lots that cover the North (Lot 1), South (Lot 2) and West (Lot 3) regions of the We",
+  "suppliers": [
+   "Aqualogic (WC) Ltd",
+   "Direct Utility Solutions Ltd",
+   "IES Utilities Group Ltd",
+   "Lynwood Civil Engineering Limited",
+   "MGC Developments Limited",
+   "NPB Utilities Limited",
+   "S & A Utilities Ltd"
+  ],
+  "tags": [
+   "award",
+   "contract"
+  ],
+  "tier": "core",
+  "title": "Meter Field Services Framework Agreement",
+  "url": "https://www.find-tender.service.gov.uk/Notice/116167-2026",
+  "value": null
+ },
  "ocds-h6vhtk-04e422": {
   "award_value": null,
   "buyer": "NHS Wales Shared Services Partnership-Procurement Services (hosted by Velindre University NHS Trust)",
@@ -3049,6 +3104,52 @@
   "tier": "related",
   "title": "DFTO  Ground Transportation Qualifying Utilities Dynamic Market",
   "url": "https://www.find-tender.service.gov.uk/Notice/115599-2026",
+  "value": null
+ },
+ "ocds-h6vhtk-06a208": {
+  "award_value": 61552.11,
+  "buyer": "The Northern Lighthouse Board",
+  "categories": [
+   "Solar, storage and heat"
+  ],
+  "contract_end": "2027-02-25T23:59:59+00:00",
+  "contract_start": "2026-12-10T00:00:00+00:00",
+  "cpv": [
+   "45453100"
+  ],
+  "deadline": "",
+  "dynamic_market": false,
+  "engagement_deadline": "",
+  "first_seen": "2026-12-08T15:41:46+00:00",
+  "framework": false,
+  "future_notice_date": "",
+  "history": {
+   "115768-2026": [
+    "UK6",
+    "2026-12-07T16:08:23Z"
+   ]
+  },
+  "last_changed": "2026-12-08T15:41:46+00:00",
+  "match": "mentioned in text",
+  "matched": [
+   "solar panel"
+  ],
+  "notice_date": "2026-12-07T16:08:23Z",
+  "notice_id": "115768-2026",
+  "notice_type": "UK6",
+  "ocid": "ocds-h6vhtk-06a208",
+  "region": "UKM75",
+  "summary": "Skerry of Ness is a tidal station. Hoxa Head is located on land and can be accessed at all times. To utilise the contractor’s time, its envisaged that Skerry of Ness will take priority to work around tidal times as required, and Hoxa Head works can be carried out around Skerry of Ness activities. Hoxa Head: Location: Hoxa Head is located on the Hoxa peninsula on the North East coast of South Ronaldsay, Orkney. The site is located on the longitude and latitude of 58°49.315 N, 003°02.085 W. The site is 400m away from a road end. There are field tracks from the road end to close to the site. Desc",
+  "suppliers": [
+   "Accted Ltd"
+  ],
+  "tags": [
+   "award",
+   "contract"
+  ],
+  "tier": "related",
+  "title": "Skerry of Ness and Hoxa Head Lighthouse Refurbishments",
+  "url": "https://www.find-tender.service.gov.uk/Notice/115768-2026",
   "value": null
  },
  "ocds-h6vhtk-06a27c": {
@@ -17630,6 +17731,335 @@
   "tier": "core",
   "title": "Electrical Equipment Maintenance",
   "url": "https://www.find-tender.service.gov.uk/Notice/115710-2026",
+  "value": null
+ },
+ "ocds-h6vhtk-07ccf4": {
+  "award_value": null,
+  "buyer": "The Police, Fire and Crime Commissioner for Essex",
+  "categories": [
+   "EV charging"
+  ],
+  "contract_end": "2027-02-19T23:59:59Z",
+  "contract_start": "2027-02-01T00:00:00Z",
+  "cpv": [
+   "45317000"
+  ],
+  "deadline": "",
+  "dynamic_market": false,
+  "engagement_deadline": "",
+  "first_seen": "2026-12-08T15:41:46+00:00",
+  "framework": false,
+  "future_notice_date": "",
+  "history": {
+   "115915-2026": [
+    "UK7",
+    "2026-12-08T09:59:35Z"
+   ]
+  },
+  "last_changed": "2026-12-08T15:41:46+00:00",
+  "match": "title or CPV",
+  "matched": [
+   "EV"
+  ],
+  "notice_date": "2026-12-08T09:59:35Z",
+  "notice_id": "115915-2026",
+  "notice_type": "UK7",
+  "ocid": "ocds-h6vhtk-07ccf4",
+  "region": "UKH34",
+  "summary": "Review, rectify and install electrical works at Dunmow Police Office",
+  "suppliers": [
+   "Laser Electrical Services Limited"
+  ],
+  "tags": [
+   "award",
+   "contract"
+  ],
+  "tier": "core",
+  "title": "EV Rectification Works",
+  "url": "https://www.find-tender.service.gov.uk/Notice/115915-2026",
+  "value": null
+ },
+ "ocds-h6vhtk-07ccf9": {
+  "award_value": null,
+  "buyer": "Royal Armouries Museum",
+  "categories": [
+   "Metering and data"
+  ],
+  "contract_end": "2029-11-30T23:59:59Z",
+  "contract_start": "2026-12-01T00:00:00Z",
+  "cpv": [
+   "72261000"
+  ],
+  "deadline": "",
+  "dynamic_market": false,
+  "engagement_deadline": "",
+  "first_seen": "2026-12-08T15:41:46+00:00",
+  "framework": false,
+  "future_notice_date": "",
+  "history": {
+   "115924-2026": [
+    "UK7",
+    "2026-12-08T10:09:42Z"
+   ]
+  },
+  "last_changed": "2026-12-08T15:41:46+00:00",
+  "match": "mentioned in text",
+  "matched": [
+   "data aggregat"
+  ],
+  "notice_date": "2026-12-08T10:09:42Z",
+  "notice_id": "115924-2026",
+  "notice_type": "UK7",
+  "ocid": "ocds-h6vhtk-07ccf9",
+  "region": "UKE42",
+  "summary": "Renewal of software support and maintenance for Royal Armouries' existing Collections Information Integration Middleware (CIIM) installation, supplied by Knowledge Integration Ltd, for a fixed three-year period from 1 December 2026 to 30 November 2029. CIIM provides essential data aggregation, integration and distribution services across Royal Armouries' internal systems and public-facing digital services. The contract includes technical support, software maintenance, bug fixes, routine software updates, security patching, incident reporting through Zendesk and two call-off development and sup",
+  "suppliers": [
+   "Knowledge Intergration Ltd"
+  ],
+  "tags": [
+   "award",
+   "contract"
+  ],
+  "tier": "core",
+  "title": "Renewal of CIIM annual licence for 3 years",
+  "url": "https://www.find-tender.service.gov.uk/Notice/115924-2026",
+  "value": null
+ },
+ "ocds-h6vhtk-07cd2b": {
+  "award_value": null,
+  "buyer": "ASTON UNIVERSITY",
+  "categories": [
+   "Solar, storage and heat",
+   "Net zero and energy services"
+  ],
+  "contract_end": "",
+  "contract_start": "",
+  "cpv": [
+   "45251200",
+   "45000000",
+   "71320000"
+  ],
+  "deadline": "",
+  "dynamic_market": false,
+  "engagement_deadline": "",
+  "first_seen": "2026-12-08T15:41:46+00:00",
+  "framework": false,
+  "future_notice_date": "",
+  "history": {
+   "116011-2026": [
+    "",
+    "2026-12-08T11:45:20Z"
+   ]
+  },
+  "last_changed": "2026-12-08T15:41:46+00:00",
+  "match": "title or CPV",
+  "matched": [
+   "District Heating",
+   "Energy"
+  ],
+  "notice_date": "2026-12-08T11:45:20Z",
+  "notice_id": "116011-2026",
+  "notice_type": "",
+  "ocid": "ocds-h6vhtk-07cd2b",
+  "region": "UKG31",
+  "summary": "Aston University has awarded a Pre-Construction Services Agreement (PCSA) to Willmott Dixon Construction through a direct award under the Pagabo National Framework for Major Works 2020. The PCSA supports the development of a new low-carbon Energy Centre at 10 Woodcock Street, Birmingham, incorporating ground-source and air-source heat pump technologies and integration with the University's District Heating Network. The agreement covers design development, cost planning, risk management, programme development and coordination ahead of the proposed main construction works.",
+  "suppliers": [
+   "Willmott Dixon Construction Limited"
+  ],
+  "tags": [
+   "award",
+   "contract"
+  ],
+  "tier": "related",
+  "title": "Energy Centre Main Contractor PCSA",
+  "url": "https://www.find-tender.service.gov.uk/Notice/116011-2026",
+  "value": null
+ },
+ "ocds-h6vhtk-07cd40": {
+  "award_value": null,
+  "buyer": "Worthing Borough Council",
+  "categories": [
+   "Solar, storage and heat",
+   "Net zero and energy services"
+  ],
+  "contract_end": "2027-03-02T23:59:59Z",
+  "contract_start": "2027-01-02T00:00:00Z",
+  "cpv": [
+   "71314300"
+  ],
+  "deadline": "",
+  "dynamic_market": false,
+  "engagement_deadline": "",
+  "first_seen": "2026-12-08T15:41:46+00:00",
+  "framework": false,
+  "future_notice_date": "",
+  "history": {
+   "116050-2026": [
+    "UK2",
+    "2026-12-08T12:14:08Z"
+   ]
+  },
+  "last_changed": "2026-12-08T15:41:46+00:00",
+  "match": "title or CPV",
+  "matched": [
+   "Heat Network",
+   "CPV 71314300"
+  ],
+  "notice_date": "2026-12-08T12:14:08Z",
+  "notice_id": "116050-2026",
+  "notice_type": "UK2",
+  "ocid": "ocds-h6vhtk-07cd40",
+  "region": "UKJ27",
+  "summary": "Briefing Note for Market Testing (not for procurement) Consultancy Support for Heat Network Zoning and Project Development in Worthing Client: Worthing Borough Council (WBC) Programme: Department for Energy Security and Net Zero (DESNZ) Heat Network Zoning Delivery Team (ZDT) Pipeline Grant Programme Budget: Up to £80,000 across the work packages (grant funded) Programme Period: December 2026 to March 2027, with all funded activities completed by 31 March 2027. 1. Background Worthing Borough Council has secured £80,000 from the DESNZ Heat Network Zoning Delivery Team (ZDT) Pipeline Programme t",
+  "suppliers": [],
+  "tags": [
+   "planning"
+  ],
+  "tier": "related",
+  "title": "Consultancy Support for Heat Network Zoning and Project Development in Worthing",
+  "url": "https://www.find-tender.service.gov.uk/Notice/116050-2026",
+  "value": null
+ },
+ "ocds-h6vhtk-07cd92": {
+  "award_value": 46229.61,
+  "buyer": "Liverpool City Council",
+  "categories": [
+   "Net zero and energy services"
+  ],
+  "contract_end": "2027-05-31T23:59:59+01:00",
+  "contract_start": "2026-12-10T00:00:00Z",
+  "cpv": [
+   "45233000"
+  ],
+  "deadline": "",
+  "dynamic_market": false,
+  "engagement_deadline": "",
+  "first_seen": "2026-12-08T15:41:46+00:00",
+  "framework": false,
+  "future_notice_date": "",
+  "history": {
+   "116193-2026": [
+    "UK5",
+    "2026-12-08T15:03:33Z"
+   ]
+  },
+  "last_changed": "2026-12-08T15:41:46+00:00",
+  "match": "title or CPV",
+  "matched": [
+   "Utilities"
+  ],
+  "notice_date": "2026-12-08T15:03:33Z",
+  "notice_id": "116193-2026",
+  "notice_type": "UK5",
+  "ocid": "ocds-h6vhtk-07cd92",
+  "region": "UKD72",
+  "summary": "Diversion works required on United Utilities equipment to allow main scheme at Vauxhall Road to be constructed.",
+  "suppliers": [
+   "UNITED UTILITIES WATER LIMITED"
+  ],
+  "tags": [
+   "award",
+   "contract"
+  ],
+  "tier": "related",
+  "title": "United Utilities Diversions - Vauxhall Road",
+  "url": "https://www.find-tender.service.gov.uk/Notice/116193-2026",
+  "value": null
+ },
+ "ocds-h6vhtk-07cd9a": {
+  "award_value": null,
+  "buyer": "DESNZ & DSIT Group Commercial",
+  "categories": [
+   "Net zero and energy services"
+  ],
+  "contract_end": "",
+  "contract_start": "",
+  "cpv": [
+   "71314000"
+  ],
+  "deadline": "",
+  "dynamic_market": false,
+  "engagement_deadline": "",
+  "first_seen": "2026-12-08T15:41:46+00:00",
+  "framework": false,
+  "future_notice_date": "",
+  "history": {
+   "116204-2026": [
+    "",
+    "2026-12-08T15:07:38Z"
+   ]
+  },
+  "last_changed": "2026-12-08T15:41:46+00:00",
+  "match": "title or CPV",
+  "matched": [
+   "CPV 71314000"
+  ],
+  "notice_date": "2026-12-08T15:07:38Z",
+  "notice_id": "116204-2026",
+  "notice_type": "",
+  "ocid": "ocds-h6vhtk-07cd9a",
+  "region": "UK",
+  "summary": "Responsive support for a broad range of ad-hoc and advisory services associated with Electricity Security Market Reform.",
+  "suppliers": [
+   "Baringa Partners LLP"
+  ],
+  "tags": [
+   "award",
+   "contract"
+  ],
+  "tier": "related",
+  "title": "Electricity Market Reform Advisory",
+  "url": "https://www.find-tender.service.gov.uk/Notice/116204-2026",
+  "value": null
+ },
+ "ocds-h6vhtk-07cda5": {
+  "award_value": 400000,
+  "buyer": "Milton Keynes City Council",
+  "categories": [
+   "Solar, storage and heat"
+  ],
+  "contract_end": "2028-01-03T23:59:59Z",
+  "contract_start": "2027-01-04T00:00:00Z",
+  "cpv": [
+   "09332000",
+   "34928500",
+   "34993000",
+   "45316110"
+  ],
+  "deadline": "",
+  "dynamic_market": false,
+  "engagement_deadline": "",
+  "first_seen": "2026-12-08T15:41:46+00:00",
+  "framework": false,
+  "future_notice_date": "",
+  "history": {
+   "116221-2026": [
+    "UK6",
+    "2026-12-08T15:30:37Z"
+   ]
+  },
+  "last_changed": "2026-12-08T15:41:46+00:00",
+  "match": "title or CPV",
+  "matched": [
+   "Solar",
+   "CPV 09332000"
+  ],
+  "notice_date": "2026-12-08T15:30:37Z",
+  "notice_id": "116221-2026",
+  "notice_type": "UK6",
+  "ocid": "ocds-h6vhtk-07cda5",
+  "region": "UKJ12",
+  "summary": "Milton Keynes City Council tendered for the provision of solar stud lights leading from bus stops to the redway and in some cases to key junctions or estate entrances. The scope to also include development of solar stud lights for subways. Further competition under GCA RM6347 Transport Technology Lot 8c: Active and Passive Infrastructure - Lighting and Electrical framework",
+  "suppliers": [
+   "CLEARVIEW INTELLIGENCE LIMITED"
+  ],
+  "tags": [
+   "award",
+   "contract"
+  ],
+  "tier": "related",
+  "title": "Solar Light Installations for Bus Stop Wayfinding",
+  "url": "https://www.find-tender.service.gov.uk/Notice/116221-2026",
   "value": null
  }
 }
