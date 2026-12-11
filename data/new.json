@@ -1,781 +1,1130 @@
 [
  {
   "award_value": null,
-  "buyer": "Westminster City Council",
+  "buyer": "South Western Ambulance Service NHS Foundation Trust",
   "categories": [
-   "Metering and data",
-   "Solar, storage and heat",
-   "Net zero and energy services"
+   "EV charging"
   ],
   "change": "update",
-  "contract_end": "2029-02-28T23:59:59+00:00",
-  "contract_start": "2027-03-01T00:00:00+00:00",
+  "contract_end": "2032-02-29T23:59:59Z",
+  "contract_start": "2027-03-01T00:00:00Z",
   "cpv": [
-   "09323000",
-   "09324000",
-   "48100000",
-   "72212100",
-   "48421000",
-   "48420000",
-   "72212421",
-   "72212420",
-   "48170000",
-   "72212170",
-   "72212700",
-   "38551000",
-   "71314000",
-   "48444100",
-   "48430000"
+   "50532000"
   ],
-  "deadline": "2027-01-15T17:00:00+00:00",
+  "deadline": "2027-01-13T12:00:00Z",
   "dynamic_market": false,
   "engagement_deadline": "",
-  "first_seen": "2026-12-04T10:51:39+00:00",
+  "first_seen": "2026-12-09T18:02:17+00:00",
   "framework": false,
-  "future_notice_date": "2026-12-16T23:59:59+00:00",
-  "last_changed": "2026-12-10T19:53:51+00:00",
+  "future_notice_date": "",
+  "last_changed": "2026-12-11T21:04:27+00:00",
   "match": "title or CPV",
   "matched": [
-   "CPV 38551000",
-   "Heat Network",
-   "CPV 09323000",
-   "CPV 71314000"
+   "EV Charg",
+   "EV",
+   "Electric Vehicle Charg"
   ],
-  "notice_date": "2026-12-10T16:45:22Z",
-  "notice_id": "117312-2026",
-  "notice_type": "UK3",
-  "ocid": "ocds-h6vhtk-078371",
-  "region": "UKI32",
-  "stage": "Pipeline",
-  "status": "Planned procurement",
-  "summary": "Westminster City Council (WCC) is looking to procure services for the provision of a unified SAAS software platform covering the full lifecycle of heat network operation of the WCC portfolio. The platform must enable the organisation to: • Meet Ofgem regulatory requirements • Prepare for heat network registration (Jan 2027) • Align with draft HNTAS and technical standards • Improve operational performance and asset value Heat networks are now regulated under the Heat Networks (Market Framework) Regulations, with: • Ofgem authorisation conditions in force • Mandatory registration requirements •",
+  "notice_date": "2026-12-11T13:48:33Z",
+  "notice_id": "117647-2026",
+  "notice_type": "UK4",
+  "ocid": "ocds-h6vhtk-07cdd2",
+  "region": "UKK43",
+  "stage": "Open tender",
+  "status": "Open for bids",
+  "summary": "SWAST-5151-E Maintenance of Electric Vehicle Chargers (PPM)",
   "suppliers": [],
   "tags": [
-   "planningUpdate"
+   "tenderUpdate"
   ],
   "tier": "core",
-  "title": "PRJ_31300 - WCC Heat Network Software",
-  "url": "https://www.find-tender.service.gov.uk/Notice/117312-2026",
-  "value": 300000
+  "title": "SWAST-5151-E Maintenance of EV Chargers (PPM)",
+  "url": "https://www.find-tender.service.gov.uk/Notice/117647-2026",
+  "value": 212100.0
  },
  {
   "award_value": null,
-  "buyer": "East Sussex County Council",
+  "buyer": "NHMF (NPC) LIMITED",
   "categories": [
+   "Energy data and management",
    "EV charging",
-   "Networks and connections"
+   "Solar, storage and heat",
+   "Energy supply (awareness only)"
   ],
-  "change": "update",
-  "contract_end": "2042-05-06T23:59:59Z",
-  "contract_start": "2027-05-07T00:00:00+01:00",
+  "change": "new",
+  "contract_end": "2030-02-28T23:59:59Z",
+  "contract_start": "2027-03-01T00:00:00Z",
   "cpv": [
-   "31158000",
-   "31681500",
+   "09310000",
    "45310000",
-   "51000000",
-   "63712600",
-   "65310000",
-   "65320000"
+   "50532000",
+   "50710000",
+   "71632000",
+   "32323500",
+   "45312000",
+   "45421148",
+   "50610000",
+   "79711000",
+   "42521000",
+   "45312100",
+   "45316000",
+   "45343200",
+   "50413200",
+   "42716100",
+   "45330000",
+   "50720000",
+   "71610000",
+   "45343000"
   ],
-  "deadline": "2027-02-19T13:00:00Z",
+  "deadline": "2027-01-18T15:00:00Z",
   "dynamic_market": false,
   "engagement_deadline": "",
-  "first_seen": "2026-12-04T10:51:39+00:00",
-  "framework": false,
-  "future_notice_date": "2026-12-01T23:59:59Z",
-  "last_changed": "2026-12-10T19:53:51+00:00",
+  "first_seen": "2026-12-11T21:04:27+00:00",
+  "framework": true,
+  "future_notice_date": "",
+  "last_changed": "2026-12-11T21:04:27+00:00",
   "match": "title or CPV",
   "matched": [
-   "Electric Vehicle Charg",
-   "Charge Point",
-   "Electric Vehicle",
-   "CPV 31158000",
-   "CPV 31681500",
-   "charging infrastructure",
-   "LEVI",
-   "CPV 65310000"
+   "Energy Management",
+   "EV Charg",
+   "CPV 09332000",
+   "CPV 42511110",
+   "CPV 45261215",
+   "Solar PV",
+   "Heat Networks",
+   "CPV 09310000"
   ],
-  "notice_date": "2026-12-10T08:12:27Z",
-  "notice_id": "116853-2026",
+  "notice_date": "2026-12-11T15:54:06Z",
+  "notice_id": "117805-2026",
   "notice_type": "UK4",
-  "ocid": "ocds-h6vhtk-07bb84",
-  "region": "UKJ22",
+  "ocid": "ocds-h6vhtk-06ead6",
+  "region": "UKN06",
   "stage": "Open tender",
   "status": "Open for bids",
-  "summary": "East Sussex County Council (ESCC) is procuring a Concession Contract for the provision of Electric Vehicle (EV) Charge Points, together with the ongoing management, operation and maintenance of the charging network. ESCC has secured £4.441 million of funding through the Local Electric Vehicle Infrastructure (LEVI) Fund, which will be provided as a subsidy to support deployment of the network. The network is intended primarily to support residents without access to off-street parking who are therefore reliant on public charging infrastructure and the majority of the charge points will be at on-",
+  "summary": "NHMF Frameworx is seeking to appoint suitably qualified and experienced contractors to a dedicated Mechanical & Electrical (M&E) Framework for Northern Ireland. The framework will give NHMF members, housing providers and other public sector organisations across Northern Ireland a compliant and flexible route to market for mechanical and electrical works, services and maintenance. It covers both domestic and commercial/communal property. The framework is divided into eight lots: Lot 1 - Electrical Services Lot 2 - Security, Access and Life Support Systems Lot 3 - Fire Safety Systems Lot 4 - Mec",
   "suppliers": [],
   "tags": [
    "tender"
   ],
   "tier": "core",
-  "title": "ESCC - JC - Concession Contract for the Provision of an Electric Vehicle Network for East Sussex (LEVI)",
-  "url": "https://www.find-tender.service.gov.uk/Notice/116853-2026",
-  "value": 691666666.67
+  "title": "Communal Mechanical and Electrical Services - Northern Ireland",
+  "url": "https://www.find-tender.service.gov.uk/Notice/117805-2026",
+  "value": 500000000
  },
  {
   "award_value": null,
-  "buyer": "The Royal Borough of Kingston upon Thames",
-  "categories": [
-   "Energy data and management",
-   "Net zero and energy services"
-  ],
-  "change": "new",
-  "contract_end": "2029-12-31T23:59:59+00:00",
-  "contract_start": "2027-01-01T00:00:00+00:00",
-  "cpv": [
-   "48100000"
-  ],
-  "deadline": "",
-  "dynamic_market": false,
-  "engagement_deadline": "",
-  "first_seen": "2026-12-10T19:53:51+00:00",
-  "framework": false,
-  "future_notice_date": "",
-  "last_changed": "2026-12-10T19:53:51+00:00",
-  "match": "title or CPV",
-  "matched": [
-   "Energy Management",
-   "Energy"
-  ],
-  "notice_date": "2026-12-10T17:15:07Z",
-  "notice_id": "117343-2026",
-  "notice_type": "UK7",
-  "ocid": "ocds-h6vhtk-07cff6",
-  "region": "UKI63",
-  "stage": "Awarded",
-  "status": "Contract signed",
-  "summary": "Software used for the efficient management of energy",
-  "suppliers": [
-   "TEAM (Energy Auditing Agency) Ltd"
-  ],
-  "tags": [
-   "award",
-   "contract"
-  ],
-  "tier": "core",
-  "title": "Energy Management s/w",
-  "url": "https://www.find-tender.service.gov.uk/Notice/117343-2026",
-  "value": null
- },
- {
-  "award_value": null,
-  "buyer": "Somerset Council",
+  "buyer": "Wokingham Borough Council",
   "categories": [
    "EV charging"
   ],
   "change": "new",
-  "contract_end": "2026-10-16T23:59:59+01:00",
-  "contract_start": "2026-09-02T00:00:00+01:00",
+  "contract_end": "2027-12-01T23:59:59+00:00",
+  "contract_start": "2027-11-01T00:00:00+00:00",
   "cpv": [
-   "45310000"
+   "65000000"
   ],
   "deadline": "",
   "dynamic_market": false,
   "engagement_deadline": "",
-  "first_seen": "2026-12-10T19:53:51+00:00",
+  "first_seen": "2026-12-11T21:04:27+00:00",
   "framework": false,
   "future_notice_date": "",
-  "last_changed": "2026-12-10T19:53:51+00:00",
+  "last_changed": "2026-12-11T21:04:27+00:00",
   "match": "title or CPV",
   "matched": [
-   "EV charg",
-   "EV"
+   "EV Charg",
+   "EV",
+   "electric vehicle charg",
+   "charging infrastructure"
   ],
-  "notice_date": "2026-12-10T09:45:14Z",
-  "notice_id": "116902-2026",
-  "notice_type": "UK7",
-  "ocid": "ocds-h6vhtk-07cf07",
-  "region": "UKK23",
-  "stage": "Ended or cancelled",
-  "status": "Contract period ended",
-  "summary": "Install EV charging points and car park works",
+  "notice_date": "2026-12-11T12:30:49Z",
+  "notice_id": "117586-2026",
+  "notice_type": "UK2",
+  "ocid": "ocds-h6vhtk-07d083",
+  "region": "UKJ11",
+  "stage": "Pipeline",
+  "status": "Market engagement",
+  "summary": "Wokingham Borough Council is seeking to appoint a Strategic Infrastructure Partner to support the delivery, operation and long-term development of a high-quality public electric vehicle charging network across the Borough. The requirement supports the Council’s electric vehicle, climate, transport and sustainability objectives, including the need to improve access to charging infrastructure for residents who do not have access to off-street parking. The Council’s ambition is to create an accessible, reliable and financially sustainable borough-wide charging portfolio that encourages EV adoptio",
+  "suppliers": [],
+  "tags": [
+   "planning"
+  ],
+  "tier": "core",
+  "title": "EV Charging Strategic Infrastructure Partnership",
+  "url": "https://www.find-tender.service.gov.uk/Notice/117586-2026",
+  "value": null
+ },
+ {
+  "award_value": null,
+  "buyer": "NATIONAL GRID UK LIMITED",
+  "categories": [
+   "Networks and connections"
+  ],
+  "change": "new",
+  "contract_end": "",
+  "contract_start": "",
+  "cpv": [
+   "45232200",
+   "45232210",
+   "45262400"
+  ],
+  "deadline": "",
+  "dynamic_market": true,
+  "engagement_deadline": "",
+  "first_seen": "2026-12-11T21:04:27+00:00",
+  "framework": false,
+  "future_notice_date": "",
+  "last_changed": "2026-12-11T21:04:27+00:00",
+  "match": "title or CPV",
+  "matched": [
+   "CPV 45232200"
+  ],
+  "notice_date": "2026-12-11T13:31:49Z",
+  "notice_id": "117629-2026",
+  "notice_type": "UK13",
+  "ocid": "ocds-h6vhtk-07d09f",
+  "region": "UKI32",
+  "stage": "Pipeline",
+  "status": "Dynamic market coming",
+  "summary": "Qualified Utilities Dynamic Market ('QUDM') for the provision of refurbishment, modification, remediation and support services associated with electricity transmission overhead line ('OHL') assets, including OHL condition works, turn-in solutions, foundations and ground investigation, steelwork fabrication and structural remediation, civils and enabling works and associated workforce support. This QUDM is divided into five Parts. Sections 1-7 below refer to the corresponding sections of the procurement platform. Section 1 - 3 of the procurement platform sets out the general conditions for memb",
+  "suppliers": [],
+  "tags": [
+   "tender"
+  ],
+  "tier": "core",
+  "title": "Overhead Line (OHL) Non-Reconductoring",
+  "url": "https://www.find-tender.service.gov.uk/Notice/117629-2026",
+  "value": null
+ },
+ {
+  "award_value": null,
+  "buyer": "SCOTTISH POWER UK PLC",
+  "categories": [
+   "Networks and connections"
+  ],
+  "change": "update",
+  "contract_end": "",
+  "contract_start": "",
+  "cpv": [
+   "31000000"
+  ],
+  "deadline": "",
+  "dynamic_market": false,
+  "engagement_deadline": "",
+  "first_seen": "2026-12-04T10:51:39+00:00",
+  "framework": false,
+  "future_notice_date": "",
+  "last_changed": "2026-12-11T21:04:27+00:00",
+  "match": "title or CPV",
+  "matched": [
+   "Substation",
+   "Substations"
+  ],
+  "notice_date": "2026-12-11T13:37:42Z",
+  "notice_id": "117637-2026",
+  "notice_type": "",
+  "ocid": "ocds-h6vhtk-031c2c",
+  "region": "UKM82",
+  "stage": "Awarded",
+  "status": "Awarded (older rules)",
+  "summary": "Supply and Delivery of Compression Connectors",
   "suppliers": [
-   "FAIRCLOTH CONSTRUCTION LIMITED"
+   "SIEMENS ENERGY LIMITED"
   ],
   "tags": [
    "award",
    "contract"
   ],
   "tier": "core",
-  "title": "Installation of EV charging units",
-  "url": "https://www.find-tender.service.gov.uk/Notice/116902-2026",
+  "title": "Compression Connectors",
+  "url": "https://www.find-tender.service.gov.uk/Notice/117637-2026",
   "value": null
  },
  {
   "award_value": null,
-  "buyer": "CAMBRIDGE UNIVERSITY HOSPITALS NHS FOUNDATION TRUST",
+  "buyer": "Bracknell Forest Borough Council",
   "categories": [
+   "EV charging",
    "Networks and connections"
   ],
   "change": "new",
-  "contract_end": "2027-12-09T23:59:59Z",
-  "contract_start": "2026-12-10T00:00:00Z",
+  "contract_end": "2041-11-16T23:59:59+00:00",
+  "contract_start": "2026-11-17T00:00:00+00:00",
   "cpv": [
+   "31158000",
    "45315300"
   ],
   "deadline": "",
   "dynamic_market": false,
   "engagement_deadline": "",
-  "first_seen": "2026-12-10T19:53:51+00:00",
+  "first_seen": "2026-12-11T21:04:27+00:00",
   "framework": false,
   "future_notice_date": "",
-  "last_changed": "2026-12-10T19:53:51+00:00",
+  "last_changed": "2026-12-11T21:04:27+00:00",
   "match": "title or CPV",
   "matched": [
-   "HV",
+   "Electric Vehicle",
+   "CPV 31158000",
+   "charge points",
    "CPV 45315300"
   ],
-  "notice_date": "2026-12-10T10:22:35Z",
-  "notice_id": "116926-2026",
+  "notice_date": "2026-12-11T11:53:46Z",
+  "notice_id": "117537-2026",
   "notice_type": "UK7",
-  "ocid": "ocds-h6vhtk-07cf19",
-  "region": "UKH12",
+  "ocid": "ocds-h6vhtk-050448",
+  "region": "UKJ11",
   "stage": "Awarded",
   "status": "Contract signed",
-  "summary": "Provision of 10 MVA HV network to CUH to provide Power supply for CCH project and additional future use. Order to cover variation order VO-005 as a result of increased traffic management measures required across the CUH campus during HV cable pulling.",
+  "summary": "Local Electric Vehicle Infrastructure Concession Contract - supply, install, operate and maintain charge points",
   "suppliers": [
-   "POWER ON CONNECTIONS LTD"
+   "ZEST ECO LTD"
   ],
   "tags": [
    "award",
    "contract"
   ],
   "tier": "core",
-  "title": "Provision of 10 MVA HV network to CUH to provide Power supply for CCH project and additional future use",
-  "url": "https://www.find-tender.service.gov.uk/Notice/116926-2026",
+  "title": "Local Electric Vehicle Infrastructure Concession Contract",
+  "url": "https://www.find-tender.service.gov.uk/Notice/117537-2026",
   "value": null
  },
  {
   "award_value": null,
-  "buyer": "ANGLIAN WATER SERVICES LIMITED",
+  "buyer": "Lancashire County Council",
   "categories": [
    "Metering and data"
   ],
-  "change": "new",
-  "contract_end": "2030-05-24T23:59:59Z",
-  "contract_start": "2027-05-25T00:00:00Z",
-  "cpv": [
-   "34990000",
-   "35113000"
-  ],
-  "deadline": "2027-01-12T23:00:00Z",
-  "dynamic_market": false,
-  "engagement_deadline": "",
-  "first_seen": "2026-12-10T19:53:51+00:00",
-  "framework": true,
-  "future_notice_date": "",
-  "last_changed": "2026-12-10T19:53:51+00:00",
-  "match": "mentioned in text",
-  "matched": [
-   "meter reading"
-  ],
-  "notice_date": "2026-12-10T16:13:46Z",
-  "notice_id": "117293-2026",
-  "notice_type": "UK4",
-  "ocid": "ocds-h6vhtk-06a692",
-  "region": "UKH12",
-  "stage": "Open tender",
-  "status": "Open for bids",
-  "summary": "Anglian Water operates over 6000 sites, spread over a large geographic area, from the Humber to the Thames estuary. Over the years, significant efficiencies have been made to the operational running through advances in technology and automation. An outcome of these advancements has seen the need for fewer operational staff to maintain expected levels of service. As a consequence of these advancements, it is now a fairly common occurrence for operational employees to be sent to site working on their own – and become a ‘Lone Worker’ (LW). There is a risk that an incident or accident may occur im",
-  "suppliers": [],
-  "tags": [
-   "tender"
-  ],
-  "tier": "core",
-  "title": "2026 WS3134224621 Lone Worker support",
-  "url": "https://www.find-tender.service.gov.uk/Notice/117293-2026",
-  "value": null
- },
- {
-  "award_value": 52131681.67,
-  "buyer": "NATIONAL GRID ELECTRICITY TRANSMISSION PLC",
-  "categories": [
-   "Networks and connections"
-  ],
-  "change": "new",
-  "contract_end": "2029-03-29T23:59:59+01:00",
-  "contract_start": "2026-12-11T00:00:00Z",
-  "cpv": [
-   "45232220"
-  ],
-  "deadline": "",
-  "dynamic_market": false,
-  "engagement_deadline": "",
-  "first_seen": "2026-12-10T19:53:51+00:00",
-  "framework": false,
-  "future_notice_date": "",
-  "last_changed": "2026-12-10T19:53:51+00:00",
-  "match": "mentioned in text",
-  "matched": [
-   "substation"
-  ],
-  "notice_date": "2026-12-10T09:20:11Z",
-  "notice_id": "116888-2026",
-  "notice_type": "UK6",
-  "ocid": "ocds-h6vhtk-07cefe",
-  "region": "UKI32",
-  "stage": "Awarded",
-  "status": "Award announced",
-  "summary": "The Contractor will be responsible for the detailed design engineering and procurement of programme critical HV plant and equipment to facilitate the construction and commissioning of the substation extension works including but not limited to all Civils, M&E, P&C, OHL, cabling works and ancillary works required (where applicable). The SGT supplier will undertake the installation and delivery, and commissioning of the 2 nos. 460MVA, 400/132kV SGTs (Free Issued by the Client) in conjunction with the Contractor. Remaining all other works under Contractor scope.",
-  "suppliers": [
-   "BAM NUTTALL LIMITED"
-  ],
-  "tags": [
-   "award",
-   "contract"
-  ],
-  "tier": "core",
-  "title": "Blyth 400kV Phase 1 Part 2",
-  "url": "https://www.find-tender.service.gov.uk/Notice/116888-2026",
-  "value": null
- },
- {
-  "award_value": 1850000,
-  "buyer": "Northern Ireland Electricity Networks Limited",
-  "categories": [
-   "Networks and connections"
-  ],
-  "change": "new",
-  "contract_end": "2029-06-01T23:59:59+01:00",
-  "contract_start": "2026-12-10T00:00:00+00:00",
-  "cpv": [
-   "72260000"
-  ],
-  "deadline": "",
-  "dynamic_market": false,
-  "engagement_deadline": "",
-  "first_seen": "2026-12-10T19:53:51+00:00",
-  "framework": false,
-  "future_notice_date": "",
-  "last_changed": "2026-12-10T19:53:51+00:00",
-  "match": "mentioned in text",
-  "matched": [
-   "substations"
-  ],
-  "notice_date": "2026-12-10T08:18:59Z",
-  "notice_id": "116854-2026",
-  "notice_type": "UK6",
-  "ocid": "ocds-h6vhtk-07ceec",
-  "region": "UK",
-  "stage": "Awarded",
-  "status": "Award announced",
-  "summary": "NIE Networks’ SCADA platform is a critical component of the Operational Technology environment, providing real-time monitoring, control, alarm management, and data acquisition across the distribution network. It enables operators to maintain safe, reliable, and efficient operation of the electrical system by consolidating information from substations, field devices, and control systems into a centralised operational view. The existing SCADA platform, based on Hitachi Energy’s Network Manager 9 (NM9) product, has been in operation since 2021. As the platform matures, several key technology comp",
-  "suppliers": [
-   "Hitachi Energy"
-  ],
-  "tags": [
-   "award",
-   "contract"
-  ],
-  "tier": "core",
-  "title": "Network Manager SCADA platform",
-  "url": "https://www.find-tender.service.gov.uk/Notice/116854-2026",
-  "value": null
- },
- {
-  "award_value": null,
-  "buyer": "The Gateway Learning Community",
-  "categories": [
-   "Net zero and energy services",
-   "Energy supply (awareness only)"
-  ],
   "change": "update",
-  "contract_end": "2028-12-31T23:59:59+00:00",
-  "contract_start": "2027-01-01T00:00:00+00:00",
+  "contract_end": "2030-02-28T23:59:59Z",
+  "contract_start": "2027-03-01T00:00:00Z",
   "cpv": [
-   "09310000",
-   "31682000"
+   "71630000"
   ],
-  "deadline": "2026-12-07T12:00:00+00:00",
+  "deadline": "2027-01-15T12:00:00Z",
   "dynamic_market": false,
   "engagement_deadline": "",
   "first_seen": "2026-12-04T10:51:39+00:00",
   "framework": false,
   "future_notice_date": "",
-  "last_changed": "2026-12-10T19:53:51+00:00",
-  "match": "title or CPV",
+  "last_changed": "2026-12-11T21:04:27+00:00",
+  "match": "mentioned in text",
   "matched": [
-   "Energy",
-   "CPV 09310000",
-   "supply of Electricity"
+   "Water Monitoring"
   ],
-  "notice_date": "2026-12-10T11:17:13Z",
-  "notice_id": "116981-2026",
-  "notice_type": "UK6",
-  "ocid": "ocds-h6vhtk-07c263",
-  "region": "UKH32",
-  "stage": "Awarded",
-  "status": "Award announced",
-  "summary": "Contract for the physical supply of Electricity and/or Gas to all Authority sites along with associated invoicing and query management service.",
-  "suppliers": [
-   "CONRAD ENERGY (TRADING) LIMITED"
-  ],
-  "tags": [
-   "award",
-   "contract"
-  ],
-  "tier": "related",
-  "title": "The Gateway Learning Community - Dynamic Market for Energy",
-  "url": "https://www.find-tender.service.gov.uk/Notice/116981-2026",
-  "value": null
- },
- {
-  "award_value": null,
-  "buyer": "Cardiff and Vale College",
-  "categories": [
-   "Net zero and energy services"
-  ],
-  "change": "update",
-  "contract_end": "2027-05-15T23:59:59+01:00",
-  "contract_start": "2027-02-15T00:00:00+00:00",
-  "cpv": [
-   "31000000",
-   "38000000",
-   "48000000"
-  ],
-  "deadline": "2027-01-11T12:00:00+00:00",
-  "dynamic_market": false,
-  "engagement_deadline": "",
-  "first_seen": "2026-12-04T10:51:39+00:00",
-  "framework": false,
-  "future_notice_date": "",
-  "last_changed": "2026-12-10T19:53:51+00:00",
-  "match": "title or CPV",
-  "matched": [
-   "Energy"
-  ],
-  "notice_date": "2026-12-10T14:09:47Z",
-  "notice_id": "117149-2026",
+  "notice_date": "2026-12-11T11:15:38Z",
+  "notice_id": "117498-2026",
   "notice_type": "UK4",
-  "ocid": "ocds-h6vhtk-07c4a1",
-  "region": "UKL22",
+  "ocid": "ocds-h6vhtk-07cad2",
+  "region": "UKD45",
   "stage": "Open tender",
   "status": "Open for bids",
-  "summary": "The purchase of Automation, Renewable Energy and Green technology Training Systems for Cardiff and Vale new campuses",
+  "summary": "The Authority has an ongoing need to establish contracts for the provision of Legionella Remedial Works. The future service provision will be split into two Lots. • Lot 1 - Reactive Maintenance and Planned Works up to £10,000 • Lot 2 - Planned Works over £10,000 Lot 1 works are split into 2 geographical areas, North and South. Potential Service Providers are invited to bid for both Lots in each area, stating their preferred area of work. Evaluation will be biased toward the most advantageous tender. Participation in the tender is restricted to members of the Dynamic Market for Legionella Servi",
   "suppliers": [],
   "tags": [
    "tenderUpdate"
   ],
-  "tier": "related",
-  "title": "Automation, Renewable Energy and Green technology Training Systems",
-  "url": "https://www.find-tender.service.gov.uk/Notice/117149-2026",
-  "value": 1024000.0
+  "tier": "core",
+  "title": "Legionella Remedial Works",
+  "url": "https://www.find-tender.service.gov.uk/Notice/117498-2026",
+  "value": 1875000
  },
  {
   "award_value": null,
-  "buyer": "Bishop Burton College",
+  "buyer": "Natural History Museum",
+  "categories": [
+   "Networks and connections"
+  ],
+  "change": "new",
+  "contract_end": "2030-03-31T23:59:59+00:00",
+  "contract_start": "2027-04-01T00:00:00+01:00",
+  "cpv": [
+   "45212313",
+   "51100000",
+   "51120000",
+   "71321000",
+   "71333000",
+   "71334000",
+   "92521000"
+  ],
+  "deadline": "",
+  "dynamic_market": false,
+  "engagement_deadline": "",
+  "first_seen": "2026-12-11T21:04:27+00:00",
+  "framework": false,
+  "future_notice_date": "2027-01-18T23:59:59+00:00",
+  "last_changed": "2026-12-11T21:04:27+00:00",
+  "match": "mentioned in text",
+  "matched": [
+   "High Voltage"
+  ],
+  "notice_date": "2026-12-11T15:48:48Z",
+  "notice_id": "117798-2026",
+  "notice_type": "UK2",
+  "ocid": "ocds-h6vhtk-07d0fc",
+  "region": "UKI33",
+  "stage": "Pipeline",
+  "status": "Market engagement",
+  "summary": "The NHM requires professional services to support the planning, design, procurement, delivery and governance of a rolling programme of Critical Mechanical, Electrical and Public Health (MEPH) infrastructure refurbishment and replacement works across the Museum estate, including distribution board upgrades, emergency lighting, fan coil upgrades, pipework replacement. Within the first year this may also include works on High Voltage. The programme will focus on maintaining operational resilience, statutory compliance, business continuity, sustainability objectives and protection of museum collec",
+  "suppliers": [],
+  "tags": [
+   "planning"
+  ],
+  "tier": "core",
+  "title": "Mechanical, Electrical and Public Health Contractor",
+  "url": "https://www.find-tender.service.gov.uk/Notice/117798-2026",
+  "value": 11800000.0
+ },
+ {
+  "award_value": null,
+  "buyer": "Scotland Gas Networks (SGN)",
+  "categories": [
+   "Networks and connections"
+  ],
+  "change": "update",
+  "contract_end": "",
+  "contract_start": "",
+  "cpv": [
+   "45231221"
+  ],
+  "deadline": "",
+  "dynamic_market": false,
+  "engagement_deadline": "",
+  "first_seen": "2026-12-04T10:51:39+00:00",
+  "framework": true,
+  "future_notice_date": "",
+  "last_changed": "2026-12-11T21:04:27+00:00",
+  "match": "mentioned in text",
+  "matched": [
+   "substation",
+   "high voltage"
+  ],
+  "notice_date": "2026-12-11T17:32:31Z",
+  "notice_id": "117857-2026",
+  "notice_type": "",
+  "ocid": "ocds-h6vhtk-02874d",
+  "region": "UKD47",
+  "stage": "Awarded",
+  "status": "Awarded (older rules)",
+  "summary": "The primary scope of the framework agreement includes steel riser refurbishment or replacement, meter box / bank installation, outlet works, and valve remediation works. The scope may also include provision for maintenance activities, CDS and associated commercial supply works, noting that there is no firm commitment at this stage. Works may be delivered on either a planned or emergency basis, depending on operational requirements.",
+  "suppliers": [
+   "Actionshake Ltd",
+   "CSD Gas Ltd",
+   "G H Preston",
+   "JDT Utilities Ltd",
+   "K&S Pipe Contractors Ltd",
+   "Semper Services Ltd"
+  ],
+  "tags": [
+   "award",
+   "contract"
+  ],
+  "tier": "core",
+  "title": "FW Works - Repex Risers / MoBs Replacements - Southern 0331",
+  "url": "https://www.find-tender.service.gov.uk/Notice/117857-2026",
+  "value": null
+ },
+ {
+  "award_value": null,
+  "buyer": "Natural History Museum",
+  "categories": [
+   "Networks and connections"
+  ],
+  "change": "new",
+  "contract_end": "2030-03-31T23:59:59+00:00",
+  "contract_start": "2027-04-01T00:00:00+01:00",
+  "cpv": [
+   "45212313",
+   "50710000",
+   "51100000",
+   "71321000",
+   "71333000",
+   "71334000",
+   "92520000",
+   "92521000"
+  ],
+  "deadline": "",
+  "dynamic_market": false,
+  "engagement_deadline": "",
+  "first_seen": "2026-12-11T21:04:27+00:00",
+  "framework": false,
+  "future_notice_date": "2027-01-18T23:59:59+00:00",
+  "last_changed": "2026-12-11T21:04:27+00:00",
+  "match": "mentioned in text",
+  "matched": [
+   "High Voltage"
+  ],
+  "notice_date": "2026-12-11T14:55:11Z",
+  "notice_id": "117722-2026",
+  "notice_type": "UK2",
+  "ocid": "ocds-h6vhtk-07d0d2",
+  "region": "UKI33",
+  "stage": "Pipeline",
+  "status": "Market engagement",
+  "summary": "The NHM requires professional services to support the planning, design, procurement, delivery and governance of a rolling programme of Critical Mechanical, Electrical and Public Health (MEPH) infrastructure refurbishment and replacement works across the Museum estate, including distribution board upgrades, emergency lighting, fan coil upgrades, pipework replacement. Within the first year this may also include works on High Voltage. The programme will focus on maintaining operational resilience, statutory compliance, business continuity, sustainability objectives and protection of museum collec",
+  "suppliers": [],
+  "tags": [
+   "planning"
+  ],
+  "tier": "core",
+  "title": "Mechanical, Electrical and Public Health Consultant",
+  "url": "https://www.find-tender.service.gov.uk/Notice/117722-2026",
+  "value": 1300000.0
+ },
+ {
+  "award_value": 200000,
+  "buyer": "SOMERSET NHS FOUNDATION TRUST",
+  "categories": [
+   "EV charging"
+  ],
+  "change": "new",
+  "contract_end": "2029-01-03T23:59:59Z",
+  "contract_start": "2027-01-04T00:00:00Z",
+  "cpv": [
+   "30163100",
+   "63712600"
+  ],
+  "deadline": "",
+  "dynamic_market": false,
+  "engagement_deadline": "",
+  "first_seen": "2026-12-11T21:04:27+00:00",
+  "framework": false,
+  "future_notice_date": "",
+  "last_changed": "2026-12-11T21:04:27+00:00",
+  "match": "mentioned in text",
+  "matched": [
+   "electric vehicle charg"
+  ],
+  "notice_date": "2026-12-11T13:16:47Z",
+  "notice_id": "117619-2026",
+  "notice_type": "UK6",
+  "ocid": "ocds-h6vhtk-07d074",
+  "region": "UKK23",
+  "stage": "Awarded",
+  "status": "Award announced",
+  "summary": "Provision of fuel cards and associated services to support the Trust's operational vehicle fleet. The contract provides access to a nationwide fuel station network for the purchase of petrol and diesel, together with access to electric vehicle charging facilities.",
+  "suppliers": [
+   "UK FUELS LIMITED"
+  ],
+  "tags": [
+   "award",
+   "contract"
+  ],
+  "tier": "core",
+  "title": "Fuel Card Services Contract",
+  "url": "https://www.find-tender.service.gov.uk/Notice/117619-2026",
+  "value": null
+ },
+ {
+  "award_value": null,
+  "buyer": "Thanet District Council",
   "categories": [
    "Solar, storage and heat",
    "Net zero and energy services"
   ],
-  "change": "new",
-  "contract_end": "2027-07-07T23:59:59+01:00",
-  "contract_start": "2027-06-01T00:00:00+01:00",
+  "change": "update",
+  "contract_end": "2027-09-27T23:59:59+01:00",
+  "contract_start": "2027-03-02T00:00:00+00:00",
   "cpv": [
-   "42511110",
-   "45331000",
+   "45300000",
+   "45453100",
+   "45261410",
    "45331100",
-   "45331200"
+   "45232141",
+   "42511110",
+   "45310000"
   ],
-  "deadline": "2027-01-29T12:00:00+00:00",
+  "deadline": "2027-01-15T14:00:00+00:00",
   "dynamic_market": false,
   "engagement_deadline": "",
-  "first_seen": "2026-12-10T19:53:51+00:00",
+  "first_seen": "2026-12-04T10:51:39+00:00",
   "framework": false,
   "future_notice_date": "",
-  "last_changed": "2026-12-10T19:53:51+00:00",
+  "last_changed": "2026-12-11T21:04:27+00:00",
   "match": "title or CPV",
   "matched": [
    "CPV 42511110",
    "Decarbonis"
   ],
-  "notice_date": "2026-12-10T14:52:30Z",
-  "notice_id": "117190-2026",
+  "notice_date": "2026-12-11T15:21:37Z",
+  "notice_id": "117757-2026",
   "notice_type": "UK4",
-  "ocid": "ocds-h6vhtk-07cfa8",
-  "region": "UKE12",
+  "ocid": "ocds-h6vhtk-07c632",
+  "region": "UKJ44",
   "stage": "Open tender",
   "status": "Open for bids",
-  "summary": "Bishop Burton College (BBC) has secured Salix funding to undertake decarbonisation works to the existing Meadows Building at its Main Campus in Bishop Burton. The College is inviting tenders from suitably qualified M&E Contractors for the replacement of existing gas-fired heating systems with new R32 heat pump and heat recovery air conditioning systems, mechanical ventilation with heat recovery (MVHR), electric heating and associated electrical and controls installations. The tender document outlines the scope, tender process, submission instructions, and evaluation criteria. The College is se",
+  "summary": "Thanet District Council wishes to select and appoint a suitable supplier for the provision of the Thanet District Council Decarbonisation Retrofit Scheme Build and invites prospective bidders to submit a Tender to meet the Employer’s requirements. Thanet District Council (TDC) requires a construction contractor to undertake the construction of Thanet District Council's Decarbonisation retrofit build under a construct with contractor design portions. The construction contractor would be required to provide the replacement of gas boilers with air source heat pumps, main electrical panel upgrade ",
   "suppliers": [],
   "tags": [
-   "tender"
+   "tenderUpdate"
   ],
   "tier": "related",
-  "title": "Bishop Burton College Phase 4 Decarbonisation Works",
-  "url": "https://www.find-tender.service.gov.uk/Notice/117190-2026",
-  "value": null
+  "title": "Thanet District Council Decarbonisation Retrofit Scheme Build",
+  "url": "https://www.find-tender.service.gov.uk/Notice/117757-2026",
+  "value": 2035396.0
  },
  {
   "award_value": null,
-  "buyer": "MUTUAL ENERGY LIMITED",
+  "buyer": "North Wales Fire and Rescue Service",
   "categories": [
    "Net zero and energy services"
   ],
   "change": "new",
-  "contract_end": "2030-04-30T23:59:59+01:00",
-  "contract_start": "2027-05-01T00:00:00+01:00",
+  "contract_end": "2027-03-31T23:59:59+01:00",
+  "contract_start": "2027-01-29T00:00:00+00:00",
   "cpv": [
-   "48517000"
+   "71321000"
   ],
-  "deadline": "2027-02-12T12:00:00+00:00",
+  "deadline": "2027-01-15T17:00:00+00:00",
   "dynamic_market": false,
   "engagement_deadline": "",
-  "first_seen": "2026-12-10T19:53:51+00:00",
+  "first_seen": "2026-12-11T21:04:27+00:00",
   "framework": false,
   "future_notice_date": "",
-  "last_changed": "2026-12-10T19:53:51+00:00",
+  "last_changed": "2026-12-11T21:04:27+00:00",
   "match": "title or CPV",
   "matched": [
-   "Energy"
+   "Decarbonis"
   ],
-  "notice_date": "2026-12-10T13:42:08Z",
-  "notice_id": "117115-2026",
+  "notice_date": "2026-12-11T13:37:39Z",
+  "notice_id": "117636-2026",
   "notice_type": "UK4",
-  "ocid": "ocds-h6vhtk-07cf83",
+  "ocid": "ocds-h6vhtk-07d09b",
+  "region": "UKL13",
+  "stage": "Open tender",
+  "status": "Open for bids",
+  "summary": "North Wales Fire and Rescue Service is seeking a suitably qualified Mechanical and Electrical Engineering Design Consultant to develop complete, coordinated RIBA Stage 4 technical design packages across five high-occupancy operational fire stations: Deeside, Caernarfon, Colwyn Bay, Holyhead, and Dolgellau. The objective of this commission is to produce unambiguous, tender-ready technical documentation for each station that enables NWFRS to proceed directly to a competitive capital works tender without further design development. ***Please note that Station plans can be requested under NDA foll",
+  "suppliers": [],
+  "tags": [
+   "tenderUpdate"
+  ],
+  "tier": "related",
+  "title": "North Wales Fire and Rescue Service M&E Designs for High Occupancy Station Decarbonisation",
+  "url": "https://www.find-tender.service.gov.uk/Notice/117636-2026",
+  "value": 29999.0
+ },
+ {
+  "award_value": null,
+  "buyer": "Apex Housing Association",
+  "categories": [
+   "Net zero and energy services"
+  ],
+  "change": "new",
+  "contract_end": "2030-06-30T23:59:59+01:00",
+  "contract_start": "2027-07-01T00:00:00+01:00",
+  "cpv": [
+   "50720000",
+   "71314310",
+   "45232141"
+  ],
+  "deadline": "2027-01-25T12:00:00+00:00",
+  "dynamic_market": false,
+  "engagement_deadline": "",
+  "first_seen": "2026-12-11T21:04:27+00:00",
+  "framework": false,
+  "future_notice_date": "",
+  "last_changed": "2026-12-11T21:04:27+00:00",
+  "match": "title or CPV",
+  "matched": [
+   "CPV 71314310"
+  ],
+  "notice_date": "2026-12-11T14:19:04Z",
+  "notice_id": "117677-2026",
+  "notice_type": "UK4",
+  "ocid": "ocds-h6vhtk-07d0b8",
   "region": "UKN06",
   "stage": "Open tender",
   "status": "Open for bids",
-  "summary": "Mutual Energy Limited is tendering for an energy market modelling software provider to assist with regulatory compliance, reporting and network planning. The four sections of the scope are General Modelling Capability, Software Capability and Support, Inputs, and Outputs. More detail on the requirements is provided within the tender documents.",
+  "summary": "Apex Housing Association and Newington Housing Association are conducting a joint procurement for heating servicing, repairs and new installations at properties they own or manage in Northern Ireland. The successful Supplier will deliver a three-star heating service, including periodic servicing, inspections and safety checks, routine and responsive maintenance, out-of-hours emergency repairs, and the installation and renewal of heating systems and associated equipment, as set out in the tender documents. One Supplier will be selected through a single tender evaluation. The successful Supplier",
   "suppliers": [],
   "tags": [
    "tender"
   ],
   "tier": "related",
-  "title": "Energy Market Modelling Software",
-  "url": "https://www.find-tender.service.gov.uk/Notice/117115-2026",
-  "value": null
+  "title": "APX042 - Heating Servicing, Repairs and  New Installations Contract",
+  "url": "https://www.find-tender.service.gov.uk/Notice/117677-2026",
+  "value": 23250000
  },
  {
-  "award_value": 4218896.46,
+  "award_value": null,
+  "buyer": "Capital City College",
+  "categories": [
+   "Solar, storage and heat"
+  ],
+  "change": "new",
+  "contract_end": "2028-07-31T23:59:59+01:00",
+  "contract_start": "2027-02-24T00:00:00+00:00",
+  "cpv": [
+   "39162000",
+   "39162100",
+   "42511110",
+   "43300000",
+   "43320000",
+   "43800000"
+  ],
+  "deadline": "2027-02-01T12:00:00+00:00",
+  "dynamic_market": false,
+  "engagement_deadline": "",
+  "first_seen": "2026-12-11T21:04:27+00:00",
+  "framework": false,
+  "future_notice_date": "2027-01-21T23:59:59+00:00",
+  "last_changed": "2026-12-11T21:04:27+00:00",
+  "match": "title or CPV",
+  "matched": [
+   "CPV 42511110"
+  ],
+  "notice_date": "2026-12-11T13:21:14Z",
+  "notice_id": "117621-2026",
+  "notice_type": "UK3",
+  "ocid": "ocds-h6vhtk-07d08d",
+  "region": "UKI32",
+  "stage": "Pipeline",
+  "status": "Planned procurement",
+  "summary": "Capital City College (the College) plans to buy specialist training equipment for its Enfield, Tottenham and Holloway campuses. Before it finalises the specification, the College wants to hear from manufacturers, integrators and resellers about what is available, how long it takes to supply, and how best to buy it when some of the rooms are still to be built. The deadline for response forms for this PME is midday 04 January 2027. Engagement will conclude 15 January 2027. This is preliminary market engagement under section 16 of the Procurement Act 2023. It is not a call for competition. Nothin",
+  "suppliers": [],
+  "tags": [
+   "planning"
+  ],
+  "tier": "related",
+  "title": "PME for Green Tech Training Equipment to Capital City College",
+  "url": "https://www.find-tender.service.gov.uk/Notice/117621-2026",
+  "value": 1000000
+ },
+ {
+  "award_value": null,
   "buyer": "Department for Energy Security & Net Zero",
   "categories": [
    "Net zero and energy services"
   ],
   "change": "update",
-  "contract_end": "2029-12-30T23:59:59+00:00",
-  "contract_start": "2026-12-14T00:00:00+00:00",
+  "contract_end": "2030-04-30T23:59:59+01:00",
+  "contract_start": "2027-05-01T00:00:00+01:00",
   "cpv": [
+   "71314300",
+   "71314000",
    "73110000"
   ],
+  "deadline": "2027-03-08T23:59:00+00:00",
+  "dynamic_market": false,
+  "engagement_deadline": "",
+  "first_seen": "2026-12-04T10:51:39+00:00",
+  "framework": false,
+  "future_notice_date": "2027-01-15T23:59:59+00:00",
+  "last_changed": "2026-12-11T21:04:27+00:00",
+  "match": "title or CPV",
+  "matched": [
+   "Energy",
+   "CPV 71314300",
+   "CPV 71314000"
+  ],
+  "notice_date": "2026-12-11T10:29:14Z",
+  "notice_id": "117455-2026",
+  "notice_type": "UK3",
+  "ocid": "ocds-h6vhtk-05978f",
+  "region": "UKI32",
+  "stage": "Pipeline",
+  "status": "Planned procurement",
+  "summary": "Energy Related Products (ERP): Procurement of the Energy Technology List (ETL) Scheme Delivery services; and ERP and ETL Research Programme Services. The Department for Energy Security and Net Zero (DESNZ) wishes to appoint a supplier(s) to undertake the following work, in the form of two contracts supplied under the following lots: Lot 1 - Energy Technology List Scheme Delivery Lot 2 – Energy Related Products and Energy Technology List Research Programme Services - Work Strand A: Energy Technology List Research Programme Services - Work Strand B: Energy-related Products Policy Support Service",
+  "suppliers": [],
+  "tags": [
+   "planningUpdate"
+  ],
+  "tier": "related",
+  "title": "Energy Related Products (ERP): Procurement of the Energy Technology List (ETL) Scheme Delivery services; and ERP and ETL Research Programme Services",
+  "url": "https://www.find-tender.service.gov.uk/Notice/117455-2026",
+  "value": 7766667
+ },
+ {
+  "award_value": 869941.0,
+  "buyer": "Blackburn With Darwen Borough Council",
+  "categories": [
+   "Net zero and energy services"
+  ],
+  "change": "new",
+  "contract_end": "2029-03-31T23:59:59+01:00",
+  "contract_start": "2027-04-01T00:00:00+01:00",
+  "cpv": [
+   "79400000"
+  ],
   "deadline": "",
+  "dynamic_market": false,
+  "engagement_deadline": "",
+  "first_seen": "2026-12-11T21:04:27+00:00",
+  "framework": true,
+  "future_notice_date": "",
+  "last_changed": "2026-12-11T21:04:27+00:00",
+  "match": "title or CPV",
+  "matched": [
+   "Energy"
+  ],
+  "notice_date": "2026-12-11T17:55:35Z",
+  "notice_id": "117861-2026",
+  "notice_type": "UK6",
+  "ocid": "ocds-h6vhtk-06f97d",
+  "region": "UKD45",
+  "stage": "Awarded",
+  "status": "Award announced",
+  "summary": "The overall objectives of the Cosy Homes in Lancashire Scheme are to: Improve the energy efficiency, thermal comfort and over-heating of Lancashire homes. Address health inequalities exacerbated by living in cold damp homes and help tackle excess winter deaths. Reduce energy bills and maximise household income Engage with Private Rented Sector Landlords to improve the energy efficiency of homes for tenants. Reduce carbon emissions from the domestic sector. To support the take up of low carbon and renewable energy technologies in the domestic sector. To attract as much funding as possible to La",
+  "suppliers": [
+   "SMART BUILD (NW) LTD"
+  ],
+  "tags": [
+   "award",
+   "contract"
+  ],
+  "tier": "related",
+  "title": "Provision of a Cosy Homes in Lancashire (CHiL) Delivery Partner for Domestic Energy Initiatives 2026",
+  "url": "https://www.find-tender.service.gov.uk/Notice/117861-2026",
+  "value": null
+ },
+ {
+  "award_value": null,
+  "buyer": "Greater Manchester Combined Authority",
+  "categories": [
+   "Net zero and energy services"
+  ],
+  "change": "new",
+  "contract_end": "2027-02-15T23:59:59Z",
+  "contract_start": "2026-10-15T00:00:00+01:00",
+  "cpv": [
+   "71241000",
+   "71314300"
+  ],
+  "deadline": "",
+  "dynamic_market": false,
+  "engagement_deadline": "",
+  "first_seen": "2026-12-11T21:04:27+00:00",
+  "framework": false,
+  "future_notice_date": "",
+  "last_changed": "2026-12-11T21:04:27+00:00",
+  "match": "title or CPV",
+  "matched": [
+   "CPV 71314300"
+  ],
+  "notice_date": "2026-12-11T15:04:34Z",
+  "notice_id": "117733-2026",
+  "notice_type": "UK7",
+  "ocid": "ocds-h6vhtk-07d0d9",
+  "region": "UKD33",
+  "stage": "Awarded",
+  "status": "Contract signed",
+  "summary": "GMCA 2200 - Strategic Discovery for Communal Heat Aggregation (Phase 2) Total contract value: £49,500.00 excluding VAT. The contract covers consultancy services for Greater Manchester Combined Authority (GMCA) to assess how low-carbon communal heating could be financed and delivered in social housing across Greater Manchester. The supplier must carry out the work as a desk-based study, working with participating registered providers of social housing, and supply four written deliverables: 1. A commercial viability report assessing whether a joint procurement is feasible. 2. A readiness assessm",
+  "suppliers": [
+   "Pineapple Sustainable Partnerships Limited"
+  ],
+  "tags": [
+   "award",
+   "contract"
+  ],
+  "tier": "related",
+  "title": "GMCA 2200 Strategic Discovery for Communal Heat Aggregation",
+  "url": "https://www.find-tender.service.gov.uk/Notice/117733-2026",
+  "value": null
+ },
+ {
+  "award_value": null,
+  "buyer": "London Borough of Hackney",
+  "categories": [
+   "Solar, storage and heat"
+  ],
+  "change": "new",
+  "contract_end": "2027-08-02T23:59:59+01:00",
+  "contract_start": "2026-08-01T00:00:00+01:00",
+  "cpv": [
+   "45216000",
+   "71000000"
+  ],
+  "deadline": "",
+  "dynamic_market": false,
+  "engagement_deadline": "",
+  "first_seen": "2026-12-11T21:04:27+00:00",
+  "framework": false,
+  "future_notice_date": "",
+  "last_changed": "2026-12-11T21:04:27+00:00",
+  "match": "title or CPV",
+  "matched": [
+   "Heat Network"
+  ],
+  "notice_date": "2026-12-11T12:28:55Z",
+  "notice_id": "117584-2026",
+  "notice_type": "UK7",
+  "ocid": "ocds-h6vhtk-07d081",
+  "region": "UKI41",
+  "stage": "Awarded",
+  "status": "Contract signed",
+  "summary": "The design guardian will lead on the coordination, design and planning impact of the heat network on Block E2 Roof of the Colville Phase 2C Project. Their role is to mitigate the design impact of the required changes on the visual aspects of the building design. They will assist with the preparation of planning applications to appropriately address these changes with the Local Planning Authority, working closely with the Client’s Planning Consultant and the main contractor.",
+  "suppliers": [
+   "Karakusevic Carson Architects Limited"
+  ],
+  "tags": [
+   "award",
+   "contract"
+  ],
+  "tier": "related",
+  "title": "Colville Estate Phase 2C Design Guardian Services - Heat Network Design Changes",
+  "url": "https://www.find-tender.service.gov.uk/Notice/117584-2026",
+  "value": null
+ },
+ {
+  "award_value": null,
+  "buyer": "Hartlepool Borough Council",
+  "categories": [
+   "Net zero and energy services"
+  ],
+  "change": "new",
+  "contract_end": "2027-05-31T23:59:59+01:00",
+  "contract_start": "2026-12-07T00:00:00Z",
+  "cpv": [
+   "71356000"
+  ],
+  "deadline": "",
+  "dynamic_market": false,
+  "engagement_deadline": "",
+  "first_seen": "2026-12-11T21:04:27+00:00",
+  "framework": false,
+  "future_notice_date": "",
+  "last_changed": "2026-12-11T21:04:27+00:00",
+  "match": "title or CPV",
+  "matched": [
+   "Energy"
+  ],
+  "notice_date": "2026-12-11T12:33:04Z",
+  "notice_id": "117587-2026",
+  "notice_type": "UK7",
+  "ocid": "ocds-h6vhtk-07d084",
+  "region": "UKC11",
+  "stage": "Awarded",
+  "status": "Contract signed",
+  "summary": "Administration of collecting the data to enable the Government Energy payments to be made in a timely manner",
+  "suppliers": [
+   "GOVTECH SOLUTIONS LIMITED"
+  ],
+  "tags": [
+   "award",
+   "contract"
+  ],
+  "tier": "related",
+  "title": "Government Energy Payments",
+  "url": "https://www.find-tender.service.gov.uk/Notice/117587-2026",
+  "value": null
+ },
+ {
+  "award_value": 74122.0,
+  "buyer": "Carmarthen Town Council",
+  "categories": [
+   "Solar, storage and heat"
+  ],
+  "change": "new",
+  "contract_end": "2027-02-28T23:59:59+00:00",
+  "contract_start": "2026-12-14T00:00:00+00:00",
+  "cpv": [
+   "45000000"
+  ],
+  "deadline": "",
+  "dynamic_market": false,
+  "engagement_deadline": "",
+  "first_seen": "2026-12-11T21:04:27+00:00",
+  "framework": false,
+  "future_notice_date": "",
+  "last_changed": "2026-12-11T21:04:27+00:00",
+  "match": "title or CPV",
+  "matched": [
+   "Solar Photovoltaic",
+   "Photovoltaic",
+   "Solar"
+  ],
+  "notice_date": "2026-12-11T13:33:55Z",
+  "notice_id": "117633-2026",
+  "notice_type": "UK6",
+  "ocid": "ocds-h6vhtk-06dd58",
+  "region": "UKL14",
+  "stage": "Awarded",
+  "status": "Award announced",
+  "summary": "Carmarthen Town Council invites suitably qualified and experienced contractors to tender for the replacement of the existing roof covering to the Grandstand at Carmarthen Park, Carmarthen, including the temporary removal, secure storage, reinstatement, testing and commissioning of the existing Solar Photovoltaic (PV) installation.The contract comprises all labour, materials, plant, scaffolding, supervision and associated works necessary to complete the project. Contractors should demonstrate experience in roofing projects and the removal and reinstatement of Solar PV systems.Full tender docume",
+  "suppliers": [
+   "TW Group (South Wales) Ltd"
+  ],
+  "tags": [
+   "award",
+   "contract"
+  ],
+  "tier": "related",
+  "title": "Roof Replacement to Existing Grandstand Including Removal and Reinstatement of Solar Photovoltaic (PV) Panels",
+  "url": "https://www.find-tender.service.gov.uk/Notice/117633-2026",
+  "value": null
+ },
+ {
+  "award_value": null,
+  "buyer": "Atomic Weapons Establishment",
+  "categories": [
+   "Solar, storage and heat"
+  ],
+  "change": "new",
+  "contract_end": "2038-07-31T23:59:59Z",
+  "contract_start": "2028-08-01T00:00:00+01:00",
+  "cpv": [
+   "42120000",
+   "42160000",
+   "42511110",
+   "44163000",
+   "45100000",
+   "45200000",
+   "45300000",
+   "45400000"
+  ],
+  "deadline": "",
+  "dynamic_market": false,
+  "engagement_deadline": "",
+  "first_seen": "2026-12-11T21:04:27+00:00",
+  "framework": true,
+  "future_notice_date": "2027-05-10T23:59:59+01:00",
+  "last_changed": "2026-12-11T21:04:27+00:00",
+  "match": "title or CPV",
+  "matched": [
+   "CPV 42511110"
+  ],
+  "notice_date": "2026-12-11T13:58:47Z",
+  "notice_id": "117658-2026",
+  "notice_type": "UK1",
+  "ocid": "ocds-h6vhtk-07d073",
+  "region": "UKJ11",
+  "stage": "Pipeline",
+  "status": "Pipeline",
+  "summary": "As stated in the Defence Nuclear Enterprise Command Paper, published by the Ministry of Defence on 25th March 2024, AWE Nuclear Securities Ltd (\"AWE\") is embarking on a National Endeavour to re-capitalise its estate and manufacturing infrastructure to meet the future needs of the United Kingdom's nuclear deterrent. We have a complex infrastructure programme: • Future Infrastructure Programme (FIP) - focusing on delivering AWE's wider infrastructure needs in relation to new office accommodation; laboratories; testing facilities; site services; and advanced manufacturing facilities. This Framewo",
+  "suppliers": [],
+  "tags": [
+   "planningUpdate"
+  ],
+  "tier": "related",
+  "title": "Water, Gas and Heating Networks - Capital Improvement Framework Agreement",
+  "url": "https://www.find-tender.service.gov.uk/Notice/117658-2026",
+  "value": 300000000
+ },
+ {
+  "award_value": null,
+  "buyer": "LIVERPOOL HEART AND CHEST HOSPITAL NHS FOUNDATION TRUST",
+  "categories": [
+   "Net zero and energy services"
+  ],
+  "change": "new",
+  "contract_end": "2027-03-31T23:59:59+01:00",
+  "contract_start": "2026-11-30T00:00:00Z",
+  "cpv": [
+   "71314300"
+  ],
+  "deadline": "",
+  "dynamic_market": false,
+  "engagement_deadline": "",
+  "first_seen": "2026-12-11T21:04:27+00:00",
+  "framework": false,
+  "future_notice_date": "",
+  "last_changed": "2026-12-11T21:04:27+00:00",
+  "match": "title or CPV",
+  "matched": [
+   "CPV 71314300"
+  ],
+  "notice_date": "2026-12-11T11:14:34Z",
+  "notice_id": "117497-2026",
+  "notice_type": "UK7",
+  "ocid": "ocds-h6vhtk-07d049",
+  "region": "UKD72",
+  "stage": "Awarded",
+  "status": "Contract signed",
+  "summary": "Thermal Systems Resilience review - LHCH and Broadgreen Site",
+  "suppliers": [
+   "STANTEC UK LIMITED"
+  ],
+  "tags": [
+   "award",
+   "contract"
+  ],
+  "tier": "related",
+  "title": "Thermal Systems Resilience review",
+  "url": "https://www.find-tender.service.gov.uk/Notice/117497-2026",
+  "value": null
+ },
+ {
+  "award_value": 310666,
+  "buyer": "Foreign, Commonwealth and Development Office",
+  "categories": [
+   "Energy supply (awareness only)"
+  ],
+  "change": "update",
+  "contract_end": "2029-12-31T23:59:59+00:00",
+  "contract_start": "2027-01-01T00:00:00+00:00",
+  "cpv": [
+   "09310000"
+  ],
+  "deadline": "2026-12-07T23:59:00+00:00",
   "dynamic_market": false,
   "engagement_deadline": "",
   "first_seen": "2026-12-04T10:51:39+00:00",
   "framework": false,
   "future_notice_date": "",
-  "last_changed": "2026-12-10T19:53:51+00:00",
+  "last_changed": "2026-12-11T21:04:27+00:00",
   "match": "title or CPV",
   "matched": [
-   "Decarbonis"
+   "CPV 09310000",
+   "Supply of electricity"
   ],
-  "notice_date": "2026-12-10T14:07:35Z",
-  "notice_id": "117147-2026",
+  "notice_date": "2026-12-11T09:55:49Z",
+  "notice_id": "117429-2026",
   "notice_type": "UK6",
-  "ocid": "ocds-h6vhtk-06c867",
+  "ocid": "ocds-h6vhtk-07ba8b",
   "region": "UKI32",
   "stage": "Awarded",
   "status": "Award announced",
-  "summary": "DESNZ is seeking to procure a consortium to deliver a research programme to build the policy-relevant evidence base for decarbonisation of the industrial sector and carbon management. The research will be spread across four main work packages on: 1. Industrial Fuel switching including electrification and alternative fuels 2. Resource and energy efficiency in industry 3. Carbon Capture, Utilisation and Storage and engineered Greenhouse Gas Removals 4. Lifecycle Assessment methods and applications in industry Additional work packages will include a flexible fund to respond to emerging evidence n",
+  "summary": "Supply of electricity for British Embassy Oslo.",
   "suppliers": [
-   "WSP UK Limited"
-  ],
-  "tags": [
-   "awardUpdate",
-   "contractUpdate"
-  ],
-  "tier": "related",
-  "title": "UK1 Industrial Decarbonisation Research Programme (IDRP)",
-  "url": "https://www.find-tender.service.gov.uk/Notice/117147-2026",
-  "value": null
- },
- {
-  "award_value": 4000000,
-  "buyer": "Utility Regulator",
-  "categories": [
-   "Net zero and energy services"
-  ],
-  "change": "new",
-  "contract_end": "2030-01-19T23:59:59+00:00",
-  "contract_start": "2027-01-20T00:00:00+00:00",
-  "cpv": [
-   "79100000",
-   "79110000",
-   "79111000",
-   "79112000",
-   "79112100",
-   "79130000",
-   "79140000",
-   "75231100"
-  ],
-  "deadline": "",
-  "dynamic_market": false,
-  "engagement_deadline": "",
-  "first_seen": "2026-12-10T19:53:51+00:00",
-  "framework": true,
-  "future_notice_date": "",
-  "last_changed": "2026-12-10T19:53:51+00:00",
-  "match": "title or CPV",
-  "matched": [
-   "Utility"
-  ],
-  "notice_date": "2026-12-10T11:15:11Z",
-  "notice_id": "116975-2026",
-  "notice_type": "UK6",
-  "ocid": "ocds-h6vhtk-06d27a",
-  "region": "UKN06",
-  "stage": "Awarded",
-  "status": "Award announced",
-  "summary": "The Northern Ireland Authority for Utility Regulation (Utility Regulator) is seeking to put in place a framework for legal advice to support the in-house team. The framework consists of four Lots. Suppliers should refer to the Specification Schedule for full detail on the requirements of this Framework Agreement. The overall estimated framework value is £4 Million (ex VAT), however you should note the requirement is demand led and the Buyer does not give any guarantee as to the volume of work that will be commissioned under this framework. The Framework Agreement will be valid for a period of ",
-  "suppliers": [
-   "Shepherd and Wedderburn",
-   "Gowling WLG (UK) LLP",
-   "BURGES SALMON LLP",
-   "NORTON ROSE FULBRIGHT LLP",
-   "Foot Anstey LLP",
-   "PA DUFFY & CO SOLICITORS (DUNGANNON) LTD",
-   "CLEAVER FULTON RANKIN LTD",
-   "MILLS SELIG LTD",
-   "Carson McDowell LLP"
-  ],
-  "tags": [
-   "award",
-   "contract"
-  ],
-  "tier": "related",
-  "title": "ID 6281449 Utility Regulator - Legal Services Framework Agreement",
-  "url": "https://www.find-tender.service.gov.uk/Notice/116975-2026",
-  "value": null
- },
- {
-  "award_value": 168950.49,
-  "buyer": "Department for Energy Security & Net Zero",
-  "categories": [
-   "Net zero and energy services"
-  ],
-  "change": "new",
-  "contract_end": "2027-07-02T23:59:59+01:00",
-  "contract_start": "2027-01-04T00:00:00+00:00",
-  "cpv": [
-   "73110000"
-  ],
-  "deadline": "",
-  "dynamic_market": false,
-  "engagement_deadline": "",
-  "first_seen": "2026-12-10T19:53:51+00:00",
-  "framework": false,
-  "future_notice_date": "",
-  "last_changed": "2026-12-10T19:53:51+00:00",
-  "match": "title or CPV",
-  "matched": [
-   "Energy",
-   "Net Zero"
-  ],
-  "notice_date": "2026-12-10T11:30:55Z",
-  "notice_id": "116994-2026",
-  "notice_type": "UK5",
-  "ocid": "ocds-h6vhtk-07cf3b",
-  "region": "UKI32",
-  "stage": "Awarded",
-  "status": "Direct award notice",
-  "summary": "DESNZ requires research services to deliver Wave 5 of the Energy and Net Zero Longitudinal Survey, within an budget of £168,950.49. The services include a longitudinal quantitative survey targeting a minimum of 1,960 responses from previous survey participants, alongside at least 100 young people aged 16–35, recruited from households within the existing survey cohort. The supplier will undertake questionnaire development, cognitive testing, fieldwork, data analysis and reporting. Deliverables include survey datasets, analysis, a final research report, technical report and findings presentation",
-  "suppliers": [
-   "I.F.F Research Limited"
-  ],
-  "tags": [
-   "award",
-   "contract"
-  ],
-  "tier": "related",
-  "title": "Energy & Net Zero (ENZ) longitudinal survey - Wave 5",
-  "url": "https://www.find-tender.service.gov.uk/Notice/116994-2026",
-  "value": null
- },
- {
-  "award_value": null,
-  "buyer": "Department of Finance",
-  "categories": [
-   "Energy supply (awareness only)"
-  ],
-  "change": "new",
-  "contract_end": "2030-03-31T23:59:59+01:00",
-  "contract_start": "2027-04-01T00:00:00+01:00",
-  "cpv": [
-   "09310000"
-  ],
-  "deadline": "",
-  "dynamic_market": false,
-  "engagement_deadline": "",
-  "first_seen": "2026-12-10T19:53:51+00:00",
-  "framework": false,
-  "future_notice_date": "",
-  "last_changed": "2026-12-10T19:53:51+00:00",
-  "match": "title or CPV",
-  "matched": [
-   "CPV 09310000"
-  ],
-  "notice_date": "2026-12-10T08:45:40Z",
-  "notice_id": "116866-2026",
-  "notice_type": "UK7",
-  "ocid": "ocds-h6vhtk-077cc7",
-  "region": "UKN06",
-  "stage": "Awarded",
-  "status": "Contract signed",
-  "summary": "This contract will be for the supply of 100 percent renewable (green) Metered Electricity for a term of 36 months. The anticipated commencement date shall be 1st April 2027 and expiry date shall be 31st March 2030.",
-  "suppliers": [
-   "Esb Independant Energy"
+   "Fortum Strøm AS"
   ],
   "tags": [
    "award",
    "contract"
   ],
   "tier": "awareness",
-  "title": "ID 6346047 DoF - Collaborative Arrangement - Provision of Metered Electricity 2027-2030",
-  "url": "https://www.find-tender.service.gov.uk/Notice/116866-2026",
-  "value": null
+  "title": "Electricity for British Embassy Oslo",
+  "url": "https://www.find-tender.service.gov.uk/Notice/117429-2026",
+  "value": 500000
  },
  {
-  "award_value": 1198544.98,
-  "buyer": "APEX HOUSING ASSOCIATION",
+  "award_value": null,
+  "buyer": "Greenhead College",
   "categories": [
    "Energy supply (awareness only)"
   ],
-  "change": "update",
-  "contract_end": "2027-12-18T23:59:59Z",
-  "contract_start": "2026-12-19T00:00:00Z",
+  "change": "new",
+  "contract_end": "",
+  "contract_start": "",
   "cpv": [
-   "09310000"
+   "09310000",
+   "31682000"
   ],
   "deadline": "",
-  "dynamic_market": false,
+  "dynamic_market": true,
   "engagement_deadline": "",
-  "first_seen": "2026-12-04T10:51:39+00:00",
+  "first_seen": "2026-12-11T21:04:27+00:00",
   "framework": false,
   "future_notice_date": "",
-  "last_changed": "2026-12-10T19:53:51+00:00",
+  "last_changed": "2026-12-11T21:04:27+00:00",
   "match": "title or CPV",
   "matched": [
    "Supply of Electricity",
    "CPV 09310000"
   ],
-  "notice_date": "2026-12-10T10:51:58Z",
-  "notice_id": "116951-2026",
-  "notice_type": "UK7",
-  "ocid": "ocds-h6vhtk-077eff",
-  "region": "UKN0A",
-  "stage": "Awarded",
-  "status": "Contract signed",
-  "summary": "Apex Housing Association is seeking to appoint a suitably licensed electricity supplier for communal landlord areas and other buildings throughout Northern Ireland. The proposed contract will be a variable-price contract for an initial period of 12 months, anticipated to commence on 19 December 2026, with an option for Apex to extend the contract for up to a further 12 months, giving a maximum contract period of 24 months. Only electricity suppliers holding an appropriate supply licence issued by the Northern Ireland Utility Regulator are eligible to tender. Information concerning historic ele",
-  "suppliers": [
-   "LCC POWER LIMITED"
-  ],
+  "notice_date": "2026-12-11T10:13:11Z",
+  "notice_id": "117438-2026",
+  "notice_type": "UK13",
+  "ocid": "ocds-h6vhtk-07d026",
+  "region": "UKE44",
+  "stage": "Pipeline",
+  "status": "Dynamic market coming",
+  "summary": "Establishment of a Dynamic Market pursuant to section 34 of the Procurement Act 2023 for the physical supply of electricity to all Authority sites along with associated invoicing and query management services. A Dynamic Market is a procurement mechanism that: •remains open to new suppliers throughout its duration; •allows suppliers to apply for admission at any time; •enables the Authority to conduct competitive selection processes among admitted suppliers For more information about this opportunity, please visit the eSourcing portal at: https://www.delta-esourcing.com/tenders/UK-UK-Huddersfie",
+  "suppliers": [],
   "tags": [
-   "award",
-   "contract"
+   "tender"
   ],
   "tier": "awareness",
-  "title": "APX052 - Supply of Electricity",
-  "url": "https://www.find-tender.service.gov.uk/Notice/116951-2026",
+  "title": "Greenhead College - Dynamic Market for Supply of Electricity",
+  "url": "https://www.find-tender.service.gov.uk/Notice/117438-2026",
   "value": null
  }
 ]
