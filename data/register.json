@@ -21068,28 +21068,33 @@
    "117930-2026": [
     "",
     "2026-12-14T09:56:22Z"
+   ],
+   "119137-2026": [
+    "",
+    "2026-12-16T12:10:09Z"
    ]
   },
-  "last_changed": "2026-12-14T21:11:21+00:00",
+  "last_changed": "2026-12-16T15:29:13+00:00",
   "match": "mentioned in text",
   "matched": [
    "solar PV",
    "battery storage",
    "energy efficiency measures"
   ],
-  "notice_date": "2026-12-14T09:56:22Z",
-  "notice_id": "117930-2026",
+  "notice_date": "2026-12-16T12:10:09Z",
+  "notice_id": "119137-2026",
   "notice_type": "",
   "ocid": "ocds-h6vhtk-07d139",
   "region": "UKM64",
-  "summary": "This Invitation to Tender (ITT) is issued by Hebridean Housing Partnership Limited (HHP) for the establishment of the Lewis & Harris Investment Works Framework 2027–2032 (the Framework). The Framework will deliver HHP's planned investment works programme to its homes in the Isle of Lewis and Harris NOTE: To register your interest in this notice and obtain any additional information please visit the Public Contracts Scotland Web Site at https://www.publiccontractsscotland.gov.uk/Search/Search_Switch.aspx?ID=850978. The buyer has indicated that it will accept electronic responses to this notice ",
+  "summary": "This Invitation to Tender (ITT) is issued by Hebridean Housing Partnership Limited (HHP) for the establishment of the Lewis & Harris Investment Works Framework 2027–2032 (the Framework). The Framework will deliver HHP's planned investment works programme to its homes in the Isle of Lewis and Harris (SC Ref:851351)",
   "suppliers": [],
   "tags": [
-   "tender"
+   "award",
+   "contract"
   ],
   "tier": "related",
   "title": "HHP Investment Works Framework - Lewis & Harris",
-  "url": "https://www.find-tender.service.gov.uk/Notice/117930-2026",
+  "url": "https://www.find-tender.service.gov.uk/Notice/119137-2026",
   "value": null
  },
  "ocds-h6vhtk-07d13a": {
@@ -21590,26 +21595,30 @@
    "118600-2026": [
     "UK4",
     "2026-12-15T12:29:11Z"
+   ],
+   "119271-2026": [
+    "UK4",
+    "2026-12-16T14:39:23Z"
    ]
   },
-  "last_changed": "2026-12-16T00:32:16+00:00",
+  "last_changed": "2026-12-16T15:29:13+00:00",
   "match": "title or CPV",
   "matched": [
    "CPV 71314000"
   ],
-  "notice_date": "2026-12-15T12:29:11Z",
-  "notice_id": "118600-2026",
+  "notice_date": "2026-12-16T14:39:23Z",
+  "notice_id": "119271-2026",
   "notice_type": "UK4",
   "ocid": "ocds-h6vhtk-07d2be",
   "region": "UKN0E",
   "summary": "Following review by the Regulatory Authority of the TSO’ Report on Ensuring a Secure, Reliable and Efficient Power System in July 2011 the TSO were requested by the SEM Committee to put in place a programme of work to solve the challenges associated with increased levels of penetration of variable non-synchronous renewable generation. In response the TSO formally commenced the DS3 Programme in September 2011. The overall aim of the DS3 Programme is to put in place the required changes to system policies, system tools and system performance to meet the challenges of operating the electricity sy",
   "suppliers": [],
   "tags": [
-   "tender"
+   "tenderUpdate"
   ],
   "tier": "related",
   "title": "SONI100 DS3 System Services – Volume Capped Gate 16",
-  "url": "https://www.find-tender.service.gov.uk/Notice/118600-2026",
+  "url": "https://www.find-tender.service.gov.uk/Notice/119271-2026",
   "value": 68704012.77
  },
  "ocds-h6vhtk-07d2e1": {
@@ -21854,6 +21863,348 @@
   "tier": "related",
   "title": "The Design and Installation of Air Source Heat Pumps to Potternewton Heights and Holborn Towers",
   "url": "https://www.find-tender.service.gov.uk/Notice/118891-2026",
+  "value": null
+ },
+ "ocds-h6vhtk-07d3a2": {
+  "award_value": null,
+  "buyer": "Sellafield Limited",
+  "categories": [
+   "EV charging"
+  ],
+  "contract_end": "2027-01-06T23:59:59Z",
+  "contract_start": "2026-11-24T00:00:00Z",
+  "cpv": [
+   "42418000"
+  ],
+  "deadline": "",
+  "dynamic_market": false,
+  "engagement_deadline": "",
+  "first_seen": "2026-12-16T15:29:13+00:00",
+  "framework": false,
+  "future_notice_date": "",
+  "history": {
+   "118987-2026": [
+    "UK7",
+    "2026-12-16T09:47:12Z"
+   ]
+  },
+  "last_changed": "2026-12-16T15:29:13+00:00",
+  "match": "mentioned in text",
+  "matched": [
+   "charging infrastructure"
+  ],
+  "notice_date": "2026-12-16T09:47:12Z",
+  "notice_id": "118987-2026",
+  "notice_type": "UK7",
+  "ocid": "ocds-h6vhtk-07d3a2",
+  "region": "UKD61",
+  "summary": "This is for the supply and delivery of two JCB TLT 30-19E electric telehandlers to support ongoing waste management operations at Sellafield Ltd, with a total contract value of £118,356.00 excluding VAT. The vehicles are required to match the operating specifications of the existing JCB equipment, maintaining compatibility with the established charging infrastructure, operating procedures and maintenance arrangements. Introducing alternative equipment could require modifications to the existing charging arrangements and potentially place additional strain on the building's electrical infrastru",
+  "suppliers": [
+   "SCOT JCB LIMITED"
+  ],
+  "tags": [
+   "award",
+   "contract"
+  ],
+  "tier": "core",
+  "title": "Provision of two electric telehandlers",
+  "url": "https://www.find-tender.service.gov.uk/Notice/118987-2026",
+  "value": null
+ },
+ "ocds-h6vhtk-07d3a3": {
+  "award_value": null,
+  "buyer": "Mid Sussex District Council",
+  "categories": [
+   "Net zero and energy services"
+  ],
+  "contract_end": "2028-12-14T23:59:59Z",
+  "contract_start": "2026-12-15T00:00:00Z",
+  "cpv": [
+   "72000000"
+  ],
+  "deadline": "",
+  "dynamic_market": false,
+  "engagement_deadline": "",
+  "first_seen": "2026-12-16T15:29:13+00:00",
+  "framework": false,
+  "future_notice_date": "",
+  "history": {
+   "118990-2026": [
+    "UK7",
+    "2026-12-16T09:51:34Z"
+   ]
+  },
+  "last_changed": "2026-12-16T15:29:13+00:00",
+  "match": "title or CPV",
+  "matched": [
+   "Energy"
+  ],
+  "notice_date": "2026-12-16T09:51:34Z",
+  "notice_id": "118990-2026",
+  "notice_type": "UK7",
+  "ocid": "ocds-h6vhtk-07d3a3",
+  "region": "UKJ28",
+  "summary": "Mid Sussex District Council has called off a contract, via direct appointment, from the GCA G-Cloud 15 Framework, for a payment system to assist with dispersing the £100 Household Energy Payment from central government.",
+  "suppliers": [
+   "ASCENDANT SOLUTIONS LTD"
+  ],
+  "tags": [
+   "award",
+   "contract"
+  ],
+  "tier": "related",
+  "title": "MSDC - Energy Payment System",
+  "url": "https://www.find-tender.service.gov.uk/Notice/118990-2026",
+  "value": null
+ },
+ "ocds-h6vhtk-07d3e1": {
+  "award_value": null,
+  "buyer": "Scottish Government",
+  "categories": [
+   "Metering and data"
+  ],
+  "contract_end": "",
+  "contract_start": "",
+  "cpv": [
+   "65100000",
+   "38421100",
+   "45332200"
+  ],
+  "deadline": "",
+  "dynamic_market": false,
+  "engagement_deadline": "",
+  "first_seen": "2026-12-16T15:29:13+00:00",
+  "framework": false,
+  "future_notice_date": "2027-03-31T00:00:00+01:00",
+  "history": {
+   "119105-2026": [
+    "",
+    "2026-12-16T11:41:36Z"
+   ]
+  },
+  "last_changed": "2026-12-16T15:29:13+00:00",
+  "match": "title or CPV",
+  "matched": [
+   "CPV 38421100",
+   "metering"
+  ],
+  "notice_date": "2026-12-16T11:41:36Z",
+  "notice_id": "119105-2026",
+  "notice_type": "",
+  "ocid": "ocds-h6vhtk-07d3e1",
+  "region": "UKM",
+  "summary": "Provision of Water and Waste Water Billing Services to the Scottish public sector and Scottish third sector organisations. The supplier will provide billing and metering services. Scottish Procurement recognises the value of early market engagement and the importance of providing suppliers with an opportunity to contribute to the development of the procurement strategy on a non-competitive and non-evaluative basis. A Request for Information (RFI) questionnaire has been developed to seek views and information from market participants. Responses received will be used to inform and support the de",
+  "suppliers": [],
+  "tags": [
+   "planning"
+  ],
+  "tier": "core",
+  "title": "Scottish Procurement Framework Agreement for Water and Waste Water Billing Services",
+  "url": "https://www.find-tender.service.gov.uk/Notice/119105-2026",
+  "value": 500000000
+ },
+ "ocds-h6vhtk-07d3e5": {
+  "award_value": null,
+  "buyer": "Hebridean Housing Partnership Ltd",
+  "categories": [
+   "Solar, storage and heat",
+   "Net zero and energy services"
+  ],
+  "contract_end": "",
+  "contract_start": "",
+  "cpv": [
+   "45211100",
+   "44221000",
+   "44221100",
+   "44221110",
+   "45421100",
+   "45421110",
+   "45421112",
+   "45421130",
+   "45421132",
+   "44221200",
+   "45421151",
+   "45211310",
+   "45232141",
+   "44112400",
+   "44112500",
+   "45260000",
+   "45261100",
+   "45261200",
+   "45310000",
+   "45311000"
+  ],
+  "deadline": "2027-01-29T12:00:00Z",
+  "dynamic_market": false,
+  "engagement_deadline": "",
+  "first_seen": "2026-12-16T15:29:13+00:00",
+  "framework": true,
+  "future_notice_date": "",
+  "history": {
+   "119112-2026": [
+    "",
+    "2026-12-16T11:44:21Z"
+   ]
+  },
+  "last_changed": "2026-12-16T15:29:13+00:00",
+  "match": "mentioned in text",
+  "matched": [
+   "solar PV",
+   "battery storage",
+   "energy efficiency measures"
+  ],
+  "notice_date": "2026-12-16T11:44:21Z",
+  "notice_id": "119112-2026",
+  "notice_type": "",
+  "ocid": "ocds-h6vhtk-07d3e5",
+  "region": "UKM64",
+  "summary": "This Invitation to Tender (ITT) is issued by Hebridean Housing Partnership Limited (HHP) for the establishment of the Uist & Barra Investment Works Framework 2027–2032 (the Framework). The Framework will deliver HHP's planned investment works programme to its homes in Uist and Barra. Please note this replaces the contract notice DEC570752 which was incorrectly titled. NOTE: To register your interest in this notice and obtain any additional information please visit the Public Contracts Scotland Web Site at https://www.publiccontractsscotland.gov.uk/Search/Search_Switch.aspx?ID=851264. The buyer",
+  "suppliers": [],
+  "tags": [
+   "tender"
+  ],
+  "tier": "related",
+  "title": "HHP Investment Works Framework - Uist & Barra",
+  "url": "https://www.find-tender.service.gov.uk/Notice/119112-2026",
+  "value": null
+ },
+ "ocds-h6vhtk-07d3e9": {
+  "award_value": null,
+  "buyer": "West Bergholt Parish Council",
+  "categories": [
+   "Solar, storage and heat"
+  ],
+  "contract_end": "2027-07-01T23:59:59+01:00",
+  "contract_start": "2027-03-30T00:00:00+01:00",
+  "cpv": [
+   "24955000",
+   "34220000",
+   "45100000",
+   "45200000",
+   "45300000"
+  ],
+  "deadline": "2027-02-05T16:00:00Z",
+  "dynamic_market": false,
+  "engagement_deadline": "",
+  "first_seen": "2026-12-16T15:29:13+00:00",
+  "framework": false,
+  "future_notice_date": "",
+  "history": {
+   "119116-2026": [
+    "UK4",
+    "2026-12-16T11:48:25Z"
+   ]
+  },
+  "last_changed": "2026-12-16T15:29:13+00:00",
+  "match": "mentioned in text",
+  "matched": [
+   "Solar panel",
+   "battery storage"
+  ],
+  "notice_date": "2026-12-16T11:48:25Z",
+  "notice_id": "119116-2026",
+  "notice_type": "UK4",
+  "ocid": "ocds-h6vhtk-07d3e9",
+  "region": "UKH34",
+  "summary": "The requirement is for a totally self contained toilet block with two male cubicles and urinals with two basins, radiator, hand dryer and two lights in one room, and a wheelchair accessible toilet with handrails, baby changing table, basin, hand dryer and radiator. Three toilet roll holders are required. The accessible toilet is to be fully DDA compliant, with an external access ramp and automatic door entry. A set of two steps are anticipated to be required to access the male toilets. An external sounding alarm is to be provided. Solar panels on the roof and battery storage is to provide all ",
+  "suppliers": [],
+  "tags": [
+   "tender"
+  ],
+  "tier": "related",
+  "title": "The design, construction, delivery, offloading and commissioning of an accessible self-contained toilet block",
+  "url": "https://www.find-tender.service.gov.uk/Notice/119116-2026",
+  "value": null
+ },
+ "ocds-h6vhtk-07d403": {
+  "award_value": null,
+  "buyer": "NORTHERN GAS NETWORKS LIMITED",
+  "categories": [
+   "EV charging"
+  ],
+  "contract_end": "2030-05-31T23:59:59+01:00",
+  "contract_start": "2027-06-01T00:00:00+01:00",
+  "cpv": [
+   "34131000",
+   "34136000"
+  ],
+  "deadline": "2027-01-11T23:59:59Z",
+  "dynamic_market": false,
+  "engagement_deadline": "",
+  "first_seen": "2026-12-16T15:29:13+00:00",
+  "framework": true,
+  "future_notice_date": "",
+  "history": {
+   "119160-2026": [
+    "UK4",
+    "2026-12-16T12:38:02Z"
+   ]
+  },
+  "last_changed": "2026-12-16T15:29:13+00:00",
+  "match": "mentioned in text",
+  "matched": [
+   "charge point"
+  ],
+  "notice_date": "2026-12-16T12:38:02Z",
+  "notice_id": "119160-2026",
+  "notice_type": "UK4",
+  "ocid": "ocds-h6vhtk-07d403",
+  "region": "UKE42",
+  "summary": "Northern Gas Networks (NGN) intends to appoint a single supplier for a range of light commercial vehicles up to 3.5 tonnes. The vehicles will support the safe and efficient transportation of operational colleagues, tools, equipment and materials across NGN's operational network, enabling planned, responsive and emergency works. The requirement covers long-wheelbase rear-wheel-drive vans, chassis cabs and drop-side vehicles, medium-wheelbase vans, small car-derived vans and 4x4 pick-ups. Deliverables will include suitable vehicle models and variants, mandatory options, agreed delivery arrangeme",
+  "suppliers": [],
+  "tags": [
+   "tender"
+  ],
+  "tier": "core",
+  "title": "Purchase of Commercial Vehicles",
+  "url": "https://www.find-tender.service.gov.uk/Notice/119160-2026",
+  "value": 18000000
+ },
+ "ocds-h6vhtk-07d43e": {
+  "award_value": null,
+  "buyer": "Clarion Housing Group",
+  "categories": [
+   "Solar, storage and heat"
+  ],
+  "contract_end": "2028-03-31T23:59:59+01:00",
+  "contract_start": "2026-12-17T00:00:00Z",
+  "cpv": [
+   "45310000"
+  ],
+  "deadline": "",
+  "dynamic_market": false,
+  "engagement_deadline": "",
+  "first_seen": "2026-12-16T15:29:13+00:00",
+  "framework": false,
+  "future_notice_date": "",
+  "history": {
+   "119258-2026": [
+    "UK7",
+    "2026-12-16T14:28:26Z"
+   ]
+  },
+  "last_changed": "2026-12-16T15:29:13+00:00",
+  "match": "title or CPV",
+  "matched": [
+   "Solar PV",
+   "Solar"
+  ],
+  "notice_date": "2026-12-16T14:28:26Z",
+  "notice_id": "119258-2026",
+  "notice_type": "UK7",
+  "ocid": "ocds-h6vhtk-07d43e",
+  "region": "UKI31",
+  "summary": "Delivery of a Solar PV installation programme across eligible properties within Clarion's portfolio, with final property numbers to be determined based on funding availability, property suitability and programme delivery requirements.",
+  "suppliers": [
+   "InstaGroup Limited"
+  ],
+  "tags": [
+   "award",
+   "contract"
+  ],
+  "tier": "related",
+  "title": "Solar PV ECO4 Delivery Pilot",
+  "url": "https://www.find-tender.service.gov.uk/Notice/119258-2026",
   "value": null
  }
 }
