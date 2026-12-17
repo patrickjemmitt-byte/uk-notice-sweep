@@ -1105,19 +1105,23 @@
    "106186-2026": [
     "UK6",
     "2026-11-09T12:25:05Z"
+   ],
+   "119474-2026": [
+    "UK7",
+    "2026-12-16T17:43:08Z"
    ]
   },
-  "last_changed": "2026-12-04T10:51:39+00:00",
+  "last_changed": "2026-12-17T11:04:31+00:00",
   "match": "title or CPV",
   "matched": [
    "District Heating"
   ],
-  "notice_date": "2026-11-09T12:25:05Z",
-  "notice_id": "106186-2026",
-  "notice_type": "UK6",
+  "notice_date": "2026-12-16T17:43:08Z",
+  "notice_id": "119474-2026",
+  "notice_type": "UK7",
   "ocid": "ocds-h6vhtk-05538f",
   "region": "UKF14",
-  "summary": "Provision of a dedicated site-based scaffolding capability available to support London Road Heat Station operational activities, planned maintenance, reactive maintenance, outage activities, scaffold inspections and emergency response requirements. The Authority sought to award 1 Contractor to this contract.",
+  "summary": "Provision of a dedicated site-based scaffolding capability available to support London Road Heat Station operational activities, planned maintenance, reactive maintenance, outage activities, scaffold inspections and emergency response requirements.",
   "suppliers": [
    "TAZIKER INDUSTRIAL LIMITED"
   ],
@@ -1127,7 +1131,7 @@
   ],
   "tier": "related",
   "title": "CPU 7584 District Heating Scaffolding Requirement",
-  "url": "https://www.find-tender.service.gov.uk/Notice/106186-2026",
+  "url": "https://www.find-tender.service.gov.uk/Notice/119474-2026",
   "value": null
  },
  "ocds-h6vhtk-055a6b": {
@@ -3038,6 +3042,54 @@
   "url": "https://www.find-tender.service.gov.uk/Notice/118198-2026",
   "value": null
  },
+ "ocds-h6vhtk-06891f": {
+  "award_value": null,
+  "buyer": "Newcastle City Council",
+  "categories": [
+   "Metering and data"
+  ],
+  "contract_end": "2027-12-31T23:59:59Z",
+  "contract_start": "2026-12-10T00:00:00Z",
+  "cpv": [
+   "45232141",
+   "45333200"
+  ],
+  "deadline": "",
+  "dynamic_market": false,
+  "engagement_deadline": "",
+  "first_seen": "2026-12-17T11:04:31+00:00",
+  "framework": false,
+  "future_notice_date": "",
+  "history": {
+   "119581-2026": [
+    "UK7",
+    "2026-12-17T10:14:56Z"
+   ]
+  },
+  "last_changed": "2026-12-17T11:04:31+00:00",
+  "match": "title or CPV",
+  "matched": [
+   "Heat Meter",
+   "meter reading"
+  ],
+  "notice_date": "2026-12-17T10:14:56Z",
+  "notice_id": "119581-2026",
+  "notice_type": "UK7",
+  "ocid": "ocds-h6vhtk-06891f",
+  "region": "UKC22",
+  "summary": "Newcastle City Council has appointed a contractor to undertake the replacement and installation of heat meters, meter reading equipment and associated communication systems across St Ann's Estate and Cruddas Park House. The works cover approximately 417 residential properties and include the installation of heat meters, hot water meters, in-home displays, wireless M-Bus communication systems, associated installation works, testing, commissioning and handover.",
+  "suppliers": [
+   "BLUE LEAF ENERGY SERVICES LTD"
+  ],
+  "tags": [
+   "award",
+   "contract"
+  ],
+  "tier": "core",
+  "title": "Heat Meter Replacement Scheme",
+  "url": "https://www.find-tender.service.gov.uk/Notice/119581-2026",
+  "value": null
+ },
  "ocds-h6vhtk-068af2": {
   "award_value": null,
   "buyer": "Tyne and Wear Passenger Transport Executive T/A Nexus",
@@ -3328,15 +3380,19 @@
    "114386-2026": [
     "UK4",
     "2026-12-02T18:09:38Z"
+   ],
+   "119605-2026": [
+    "UK4",
+    "2026-12-17T10:46:13Z"
    ]
   },
-  "last_changed": "2026-12-04T10:51:39+00:00",
+  "last_changed": "2026-12-17T11:04:31+00:00",
   "match": "mentioned in text",
   "matched": [
    "sub-meter"
   ],
-  "notice_date": "2026-12-02T18:09:38Z",
-  "notice_id": "114386-2026",
+  "notice_date": "2026-12-17T10:46:13Z",
+  "notice_id": "119605-2026",
   "notice_type": "UK4",
   "ocid": "ocds-h6vhtk-069ded",
   "region": "UKE13",
@@ -3347,7 +3403,7 @@
   ],
   "tier": "core",
   "title": "Framework Agreement for the Provision of Facilities Management Repair and Maintenance Services",
-  "url": "https://www.find-tender.service.gov.uk/Notice/114386-2026",
+  "url": "https://www.find-tender.service.gov.uk/Notice/119605-2026",
   "value": 8980241
  },
  "ocds-h6vhtk-06a0bf": {
@@ -6609,6 +6665,68 @@
   "url": "https://www.find-tender.service.gov.uk/Notice/111516-2026",
   "value": null
  },
+ "ocds-h6vhtk-06f7f8": {
+  "award_value": null,
+  "buyer": "Swindon Borough Council",
+  "categories": [
+   "Solar, storage and heat"
+  ],
+  "contract_end": "2029-04-09T23:59:59+01:00",
+  "contract_start": "2027-05-10T00:00:00+01:00",
+  "cpv": [
+   "45210000",
+   "45211000",
+   "45220000",
+   "45223200",
+   "45453100",
+   "50000000",
+   "09331000",
+   "39141400",
+   "39700000",
+   "44112500",
+   "44500000",
+   "45000000",
+   "71315300",
+   "71334000",
+   "90722200",
+   "45442100",
+   "45330000",
+   "45310000",
+   "45262522",
+   "45432100"
+  ],
+  "deadline": "2027-01-27T12:00:00Z",
+  "dynamic_market": false,
+  "engagement_deadline": "",
+  "first_seen": "2026-12-17T11:04:31+00:00",
+  "framework": false,
+  "future_notice_date": "",
+  "history": {
+   "119531-2026": [
+    "UK4",
+    "2026-12-17T09:19:37Z"
+   ]
+  },
+  "last_changed": "2026-12-17T11:04:31+00:00",
+  "match": "title or CPV",
+  "matched": [
+   "CPV 09331000"
+  ],
+  "notice_date": "2026-12-17T09:19:37Z",
+  "notice_id": "119531-2026",
+  "notice_type": "UK4",
+  "ocid": "ocds-h6vhtk-06f7f8",
+  "region": "UKK14",
+  "summary": "Swindon Borough Council has a housing stock of approximately 10,500 properties across the Borough, of which approximately 600 properties are void each year. Vacant properties may require refurbishment, general maintenance, repair and or improvements to return them for re-letting in line with Swindon’s Re-let Standard. The works can range from minor repairs to major capital works requiring full property renovation, depending on the age of the property and condition upon return. The Council wishes to appoint a single contractor to deliver works on approximately 175 properties per annum; the bala",
+  "suppliers": [],
+  "tags": [
+   "tender"
+  ],
+  "tier": "related",
+  "title": "The Provision of Vacant Property Repairs (Voids)",
+  "url": "https://www.find-tender.service.gov.uk/Notice/119531-2026",
+  "value": 6403470.0
+ },
  "ocds-h6vhtk-06f84f": {
   "award_value": 272652,
   "buyer": "UK Atomic Energy Authority",
@@ -7280,6 +7398,58 @@
   "title": "Contract for the Execution of WWP works at  Waunarlwydd Phase 2",
   "url": "https://www.find-tender.service.gov.uk/Notice/110041-2026",
   "value": 2900000.0
+ },
+ "ocds-h6vhtk-077a8e": {
+  "award_value": null,
+  "buyer": "North Ayrshire Council",
+  "categories": [
+   "Solar, storage and heat"
+  ],
+  "contract_end": "",
+  "contract_start": "",
+  "cpv": [
+   "45260000",
+   "45320000",
+   "50700000",
+   "45261215"
+  ],
+  "deadline": "",
+  "dynamic_market": false,
+  "engagement_deadline": "",
+  "first_seen": "2026-12-17T11:04:31+00:00",
+  "framework": false,
+  "future_notice_date": "",
+  "history": {
+   "119414-2026": [
+    "",
+    "2026-12-16T16:18:44Z"
+   ]
+  },
+  "last_changed": "2026-12-17T11:04:31+00:00",
+  "match": "title or CPV",
+  "matched": [
+   "Solar PV",
+   "Solar",
+   "CPV 45261215",
+   "photovoltaic"
+  ],
+  "notice_date": "2026-12-16T16:18:44Z",
+  "notice_id": "119414-2026",
+  "notice_type": "",
+  "ocid": "ocds-h6vhtk-077a8e",
+  "region": "UKM93",
+  "summary": "North Ayrshire Council (\"the Council\") invites tenders for the provision of a Measured `Term Contract for a combined re-roofing, re-rendering, external wall insulation and solar photovoltaic (PV) installation programme to residential properties at various locations throughout North Ayrshire. The initial contract period will be three (3) years from the commencement date of 1 April 2027 to 31 March 2030, with the option to extend for up to two (2) additional periods of twelve (12) months each, at the sole discretion of the Council. Lots are not being used for this tender for the reason(s) stated",
+  "suppliers": [
+   "Marley Contract Services"
+  ],
+  "tags": [
+   "award",
+   "contract"
+  ],
+  "tier": "related",
+  "title": "Measured Term Contract for Combined Re-Roofing, Re-Rendering, EWI and Solar PV Programme",
+  "url": "https://www.find-tender.service.gov.uk/Notice/119414-2026",
+  "value": null
  },
  "ocds-h6vhtk-077be8": {
   "award_value": null,
@@ -8555,6 +8725,56 @@
   "tier": "core",
   "title": "Tender for the Provision of Electricity & Gas Meter Operator Provider (MOP) Services and Data Collector/Aggregator (DCDA) Services",
   "url": "https://www.find-tender.service.gov.uk/Notice/114073-2026",
+  "value": null
+ },
+ "ocds-h6vhtk-07895f": {
+  "award_value": 150000.0,
+  "buyer": "Wiltshire Council",
+  "categories": [
+   "Solar, storage and heat"
+  ],
+  "contract_end": "2029-12-31T23:59:59+00:00",
+  "contract_start": "2027-01-01T00:00:00+00:00",
+  "cpv": [
+   "09330000",
+   "34520000",
+   "51100000"
+  ],
+  "deadline": "",
+  "dynamic_market": false,
+  "engagement_deadline": "",
+  "first_seen": "2026-12-17T11:04:31+00:00",
+  "framework": false,
+  "future_notice_date": "",
+  "history": {
+   "119482-2026": [
+    "UK6",
+    "2026-12-16T18:44:59Z"
+   ]
+  },
+  "last_changed": "2026-12-17T11:04:31+00:00",
+  "match": "title or CPV",
+  "matched": [
+   "Solar Panel",
+   "Solar",
+   "CPV 09330000"
+  ],
+  "notice_date": "2026-12-16T18:44:59Z",
+  "notice_id": "119482-2026",
+  "notice_type": "UK6",
+  "ocid": "ocds-h6vhtk-07895f",
+  "region": "UKK15",
+  "summary": "Wiltshire Council are running a procurement for the installation of solar panels for Wiltshire's boating community, particularly vulnerable liveaboard boat residents experiencing fuel poverty and financial hardship. The project aims to improve affordability of energy, energy resilience and environmental sustainability through off-grid solar energy solutions.",
+  "suppliers": [
+   "A J Marine and Solar"
+  ],
+  "tags": [
+   "award",
+   "contract"
+  ],
+  "tier": "related",
+  "title": "FM2641 Installation of Solar Panels on Narrow Boats",
+  "url": "https://www.find-tender.service.gov.uk/Notice/119482-2026",
   "value": null
  },
  "ocds-h6vhtk-078d47": {
@@ -20379,27 +20599,42 @@
    "117438-2026": [
     "UK13",
     "2026-12-11T10:13:11Z"
+   ],
+   "119541-2026": [
+    "UK14",
+    "2026-12-17T09:33:55Z"
    ]
   },
-  "last_changed": "2026-12-11T21:04:27+00:00",
+  "last_changed": "2026-12-17T11:04:31+00:00",
   "match": "title or CPV",
   "matched": [
    "Supply of Electricity",
    "CPV 09310000"
   ],
-  "notice_date": "2026-12-11T10:13:11Z",
-  "notice_id": "117438-2026",
-  "notice_type": "UK13",
+  "notice_date": "2026-12-17T09:33:55Z",
+  "notice_id": "119541-2026",
+  "notice_type": "UK14",
   "ocid": "ocds-h6vhtk-07d026",
   "region": "UKE44",
   "summary": "Establishment of a Dynamic Market pursuant to section 34 of the Procurement Act 2023 for the physical supply of electricity to all Authority sites along with associated invoicing and query management services. A Dynamic Market is a procurement mechanism that: •remains open to new suppliers throughout its duration; •allows suppliers to apply for admission at any time; •enables the Authority to conduct competitive selection processes among admitted suppliers For more information about this opportunity, please visit the eSourcing portal at: https://www.delta-esourcing.com/tenders/UK-UK-Huddersfie",
-  "suppliers": [],
+  "suppliers": [
+   "Brook Green Supply Limited",
+   "Conrad Energy Group Limited",
+   "Drax Energy Solutions Limited",
+   "Ecotricity Limited",
+   "Marble Power Limited",
+   "SSE Energy Supply Limited",
+   "GETVOLTER LTD",
+   "YÜ ENERGY RETAIL LIMITED",
+   "Npower Commercial Gas Limited"
+  ],
   "tags": [
-   "tender"
+   "award",
+   "contract"
   ],
   "tier": "awareness",
   "title": "Greenhead College - Dynamic Market for Supply of Electricity",
-  "url": "https://www.find-tender.service.gov.uk/Notice/117438-2026",
+  "url": "https://www.find-tender.service.gov.uk/Notice/119541-2026",
   "value": null
  },
  "ocds-h6vhtk-07d049": {
@@ -22206,5 +22441,187 @@
   "title": "Solar PV ECO4 Delivery Pilot",
   "url": "https://www.find-tender.service.gov.uk/Notice/119258-2026",
   "value": null
+ },
+ "ocds-h6vhtk-07d476": {
+  "award_value": null,
+  "buyer": "Ashford Borough Council",
+  "categories": [
+   "Net zero and energy services"
+  ],
+  "contract_end": "2027-03-31T23:59:59+01:00",
+  "contract_start": "2026-12-16T00:00:00Z",
+  "cpv": [
+   "72000000"
+  ],
+  "deadline": "",
+  "dynamic_market": false,
+  "engagement_deadline": "",
+  "first_seen": "2026-12-17T11:04:31+00:00",
+  "framework": false,
+  "future_notice_date": "",
+  "history": {
+   "119364-2026": [
+    "UK7",
+    "2026-12-16T15:45:37Z"
+   ]
+  },
+  "last_changed": "2026-12-17T11:04:31+00:00",
+  "match": "title or CPV",
+  "matched": [
+   "Energy"
+  ],
+  "notice_date": "2026-12-16T15:45:37Z",
+  "notice_id": "119364-2026",
+  "notice_type": "UK7",
+  "ocid": "ocds-h6vhtk-07d476",
+  "region": "UKJ45",
+  "summary": "Call off contract via G Cloud.",
+  "suppliers": [
+   "EVOUCHERS LTD"
+  ],
+  "tags": [
+   "award",
+   "contract"
+  ],
+  "tier": "related",
+  "title": "Energy Scheme e-vouchers",
+  "url": "https://www.find-tender.service.gov.uk/Notice/119364-2026",
+  "value": null
+ },
+ "ocds-h6vhtk-07d480": {
+  "award_value": null,
+  "buyer": "Ofgem",
+  "categories": [
+   "Networks and connections",
+   "Energy supply (awareness only)"
+  ],
+  "contract_end": "2031-02-28T23:59:59+00:00",
+  "contract_start": "2027-03-01T00:00:00+00:00",
+  "cpv": [
+   "71300000",
+   "79410000",
+   "65200000",
+   "65300000",
+   "65400000"
+  ],
+  "deadline": "2027-01-15T12:00:00+00:00",
+  "dynamic_market": false,
+  "engagement_deadline": "",
+  "first_seen": "2026-12-17T11:04:31+00:00",
+  "framework": false,
+  "future_notice_date": "",
+  "history": {
+   "119383-2026": [
+    "UK4",
+    "2026-12-16T16:01:17Z"
+   ]
+  },
+  "last_changed": "2026-12-17T11:04:31+00:00",
+  "match": "title or CPV",
+  "matched": [
+   "CPV 65300000",
+   "CPV 65400000"
+  ],
+  "notice_date": "2026-12-16T16:01:17Z",
+  "notice_id": "119383-2026",
+  "notice_type": "UK4",
+  "ocid": "ocds-h6vhtk-07d480",
+  "region": "UKI42",
+  "summary": "The provision of technical and engineering advice and services to assist the E&T directorate in delivering its core responsibilities for Electricity Distribution, Electricity Transmission, Electricity Generation and Electricity Storage. The use of this contract is to fulfil short term aims or peaks in workload where recruitment is not appropriate. Successful delivery will give Ofgem confidence that technical proposals have been reviewed consistently and objectively. Advice provided through the contract should help identify risks, highlight evidence gaps and improve understanding of the options",
+  "suppliers": [],
+  "tags": [
+   "tender"
+  ],
+  "tier": "core",
+  "title": "2026-066 Engineering: Electricity Generation, Demand, Storage, Transmission and Distribution",
+  "url": "https://www.find-tender.service.gov.uk/Notice/119383-2026",
+  "value": 1200000.0
+ },
+ "ocds-h6vhtk-07d4bb": {
+  "award_value": null,
+  "buyer": "Phoenix Energy Group Ltd",
+  "categories": [
+   "Metering and data"
+  ],
+  "contract_end": "2030-06-30T23:59:59+01:00",
+  "contract_start": "2027-07-01T00:00:00+01:00",
+  "cpv": [
+   "66172000"
+  ],
+  "deadline": "2027-05-04T12:00:00+01:00",
+  "dynamic_market": false,
+  "engagement_deadline": "",
+  "first_seen": "2026-12-17T11:04:31+00:00",
+  "framework": true,
+  "future_notice_date": "2027-04-01T23:59:59+01:00",
+  "history": {
+   "119470-2026": [
+    "UK3",
+    "2026-12-16T17:31:49Z"
+   ]
+  },
+  "last_changed": "2026-12-17T11:04:31+00:00",
+  "match": "title or CPV",
+  "matched": [
+   "metering",
+   "gas meters"
+  ],
+  "notice_date": "2026-12-16T17:31:49Z",
+  "notice_id": "119470-2026",
+  "notice_type": "UK3",
+  "ocid": "ocds-h6vhtk-07d4bb",
+  "region": "UKN06",
+  "summary": "Phoenix Energy Group Ltd (\"Phoenix\") intends to procure Payment Service Providers (\"PSPs\") to support a new pay-as-you-go (\"PAYG\") gas metering solution in Northern Ireland. The new PAYG solution is being delivered by EYKON and consists of ultrasonic gas meters, a Meter Management System (\"MMS\") and an NB-IoT communications network. It will be used by the Northern Ireland gas distribution network operators (Phoenix, Kinecx Energy Limited and SGN Evolve Network Ltd) and domestic gas suppliers (SSE Airtricity and Firmus Energy). PSPs will collect top-up payments from gas consumers on behalf of t",
+  "suppliers": [],
+  "tags": [
+   "planning"
+  ],
+  "tier": "core",
+  "title": "Notification of a planned procurement in connection with a framework for the appointment of Payment Service Providers (PSPs) in conjunction with the introduction of a new Pay As You Go gas metering system for domestic users throughout Northern Ireland.",
+  "url": "https://www.find-tender.service.gov.uk/Notice/119470-2026",
+  "value": 4750000
+ },
+ "ocds-h6vhtk-07d4e1": {
+  "award_value": null,
+  "buyer": "Isle of Anglesey County Council",
+  "categories": [
+   "Net zero and energy services"
+  ],
+  "contract_end": "2029-05-01T23:59:59+01:00",
+  "contract_start": "2027-05-01T00:00:00+01:00",
+  "cpv": [
+   "45000000"
+  ],
+  "deadline": "2027-03-15T12:00:00+00:00",
+  "dynamic_market": false,
+  "engagement_deadline": "",
+  "first_seen": "2026-12-17T11:04:31+00:00",
+  "framework": false,
+  "future_notice_date": "2027-02-08T23:59:59+00:00",
+  "history": {
+   "119544-2026": [
+    "UK3",
+    "2026-12-17T09:35:10Z"
+   ]
+  },
+  "last_changed": "2026-12-17T11:04:31+00:00",
+  "match": "mentioned in text",
+  "matched": [
+   "energy efficiency works"
+  ],
+  "notice_date": "2026-12-17T09:35:10Z",
+  "notice_id": "119544-2026",
+  "notice_type": "UK3",
+  "ocid": "ocds-h6vhtk-07d4e1",
+  "region": "UKL11",
+  "summary": "IOACC are looking to appoint a suitable main contractor for the Proposed Planned Maintenance Work at Trem Eryri Llanfairpwll of the refurbishment works of energy efficiency works along with external environmental works of circa 57 mixed properties.",
+  "suppliers": [],
+  "tags": [
+   "planning"
+  ],
+  "tier": "related",
+  "title": "PMC 491 - Trem Eryri Llanfairpwll",
+  "url": "https://www.find-tender.service.gov.uk/Notice/119544-2026",
+  "value": 4166666.67
  }
 }
