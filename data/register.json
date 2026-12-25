@@ -26390,5 +26390,62 @@
   "title": "Sub-metering project for St Mary's Hospital",
   "url": "https://www.find-tender.service.gov.uk/Notice/122296-2026",
   "value": null
+ },
+ "ocds-h6vhtk-07dafa": {
+  "award_value": null,
+  "buyer": "First Garden Cities Homes",
+  "categories": [
+   "Net zero and energy services"
+  ],
+  "contract_end": "2035-04-18T23:59:59+01:00",
+  "contract_start": "2027-04-19T00:00:00+01:00",
+  "cpv": [
+   "45212350",
+   "45261910",
+   "45262500",
+   "45321000",
+   "45331210",
+   "45421100",
+   "45432100",
+   "45442100",
+   "45453000",
+   "45454100",
+   "50700000",
+   "63121100",
+   "71314300",
+   "90911100",
+   "98392000"
+  ],
+  "deadline": "",
+  "dynamic_market": false,
+  "engagement_deadline": "",
+  "first_seen": "2026-12-25T11:39:12+00:00",
+  "framework": true,
+  "future_notice_date": "",
+  "history": {
+   "122337-2026": [
+    "UK2",
+    "2026-12-24T11:57:30Z"
+   ]
+  },
+  "last_changed": "2026-12-25T11:39:12+00:00",
+  "match": "title or CPV",
+  "matched": [
+   "CPV 71314300"
+  ],
+  "notice_date": "2026-12-24T11:57:30Z",
+  "notice_id": "122337-2026",
+  "notice_type": "UK2",
+  "ocid": "ocds-h6vhtk-07dafa",
+  "region": "UKH23",
+  "summary": "First Garden Cities Homes (FGCH) intends to set up an open framework under the Procurement Act 2023 to buy works and services for a programme, of about four years, to improve the energy performance of its homes in Letchworth Garden City, Hertfordshire, including the remediation of damp and mould if present. Many of the homes are listed buildings or lie within the Letchworth Garden City conservation area. Planning and heritage controls mean that insulation on these homes can only be fitted internally (no EWIS), and that doors and windows on heritage homes can be subject to strict restrictions. ",
+  "suppliers": [],
+  "tags": [
+   "planning"
+  ],
+  "tier": "related",
+  "title": "First Garden Cities Homes Heritage Works Open Framework",
+  "url": "https://www.find-tender.service.gov.uk/Notice/122337-2026",
+  "value": null
  }
 }
