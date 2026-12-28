@@ -1,5 +1,5 @@
 {
- "changes": 1,
+ "changes": 0,
  "counts_by_stage": {
   "Awaiting award": 50,
   "Awarded": 283,
@@ -9,11 +9,11 @@
   "Pipeline": 80
  },
  "error": "",
- "last_run": "2026-12-25T11:39:12+00:00",
- "last_success": "2026-12-25T11:39:12+00:00",
- "pages": 12,
- "releases_read": 1102,
+ "last_run": "2026-12-28T13:24:24+00:00",
+ "last_success": "2026-12-28T13:24:24+00:00",
+ "pages": 6,
+ "releases_read": 556,
  "result": "ok",
  "tracked_total": 524,
- "window_from": "2026-12-22T11:42:16+00:00"
+ "window_from": "2026-12-23T11:39:12+00:00"
 }
