@@ -2,7 +2,14 @@ name: Notice sweep
 
 on:
   schedule:
-    # 04:23 UTC on weekdays. Monday picks up everything since Friday.
+    # Five tries a night, all UTC, so fresh data is in before the 07:00 update.
+    # GitHub often starts scheduled jobs hours late (recent runs finished around 11:00 to 13:00),
+    # so two of the tries are the evening before. Extra runs are harmless: the sweep re-reads two
+    # days and only flags what is genuinely new. Monday picks up everything since Friday.
+    - cron: "23 20 * * 0-4"
+    - cron: "23 22 * * 0-4"
+    - cron: "23 0 * * 1-5"
+    - cron: "23 2 * * 1-5"
     - cron: "23 4 * * 1-5"
   workflow_dispatch:
     inputs:
