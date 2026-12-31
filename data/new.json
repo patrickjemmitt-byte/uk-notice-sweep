@@ -1,1 +1,63 @@
-[]
+[
+ {
+  "award_value": null,
+  "buyer": "Kent County Council (t/a Laser)",
+  "categories": [
+   "Metering and data",
+   "Net zero and energy services",
+   "Energy supply (awareness only)"
+  ],
+  "change": "new",
+  "contract_end": "2032-09-30T23:59:59+01:00",
+  "contract_start": "2026-10-02T00:00:00+01:00",
+  "cpv": [
+   "09000000",
+   "09310000",
+   "09100000",
+   "09123000",
+   "71314000",
+   "71314100"
+  ],
+  "deadline": "",
+  "dynamic_market": false,
+  "engagement_deadline": "",
+  "first_seen": "2026-12-31T12:29:57+00:00",
+  "framework": true,
+  "future_notice_date": "",
+  "last_changed": "2026-12-31T12:29:57+00:00",
+  "match": "title or CPV",
+  "matched": [
+   "Meter Operation",
+   "Metering",
+   "unmetered",
+   "CPV 71314000",
+   "Supply of Gas",
+   "CPV 09310000",
+   "CPV 09123000",
+   "Supply of Electricity"
+  ],
+  "notice_date": "2026-12-31T10:02:01Z",
+  "notice_id": "122715-2026",
+  "notice_type": "UK7",
+  "ocid": "ocds-h6vhtk-05d93e",
+  "region": "UKJ46",
+  "stage": "Awarded",
+  "status": "Contract signed",
+  "summary": "This contract details notice records entry into the framework agreement by the following suppliers: Lot 1: nPower Commercial Gas Limited (Primary Supplier), entered into 1 October 2026; TotalEnergies Gas & Power Limited (Secondary Supplier), entered into 1 October 2026; EDF Energy Customers Limited (Secondary Supplier), entered into 1 October 2026 Lot 2: TotalEnergies Gas & Power Limited (Primary Supplier), entered into 1 October 2026 Lot 3: nPower Commercial Gas Limited, entered into 1 October 2026; EDF Energy Customers Limited, entered into 1 October 2026; CUB (UK) LTD, entered into 1 Octobe",
+  "suppliers": [
+   "nPower Commercial Gas Limited",
+   "TotalEnergies Gas & Power Limited",
+   "EDF Energy Customers Limited",
+   "CUB (UK) LTD",
+   "Gridbeyond Limited"
+  ],
+  "tags": [
+   "awardUpdate",
+   "contractUpdate"
+  ],
+  "tier": "core",
+  "title": "28-32 Flexible Procurement and Supply of Gas and/or Electricity",
+  "url": "https://www.find-tender.service.gov.uk/Notice/122715-2026",
+  "value": null
+ }
+]
