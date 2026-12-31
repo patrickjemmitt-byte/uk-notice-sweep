@@ -26644,6 +26644,7 @@
   "award_value": null,
   "buyer": "Oxfordshire County Council",
   "categories": [
+   "Metering and data",
    "Networks and connections"
   ],
   "contract_end": "2027-10-04T23:59:59+01:00",
@@ -26670,7 +26671,8 @@
   "last_changed": "2026-12-31T01:10:44+00:00",
   "match": "title or CPV",
   "matched": [
-   "CPV 65300000"
+   "CPV 65300000",
+   "Unmetered"
   ],
   "notice_date": "2026-12-30T16:08:53Z",
   "notice_id": "122695-2026",
