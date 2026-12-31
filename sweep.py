@@ -29,7 +29,7 @@ CATEGORIES = {
         "tier": "core",
         "any": [r"meter(?:ing)? operator", r"meter operation", r"data collector", r"data aggregat",
                 r"half[- ]hourly", r"smart meter", r"sub[- ]?meter", r"\bMHHS\b", r"meter reading",
-                r"automat(?:ic|ed) meter", r"\bmetering\b", r"meter asset",
+                r"automat(?:ic|ed) meter", r"\bmetering\b", r"meter asset", r"unmetered",
                 r"(?:electricity|energy|gas|water|heat|utility|utilities|AMR) meters?\b", r"water monitoring"],
         "title": [r"\bmeters\b"],
         "cpv": ["38550", "38551", "38552", "38553", "38554", "38421100", "655", "504111", "504112", "504113"],
