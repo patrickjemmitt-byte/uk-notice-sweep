@@ -1,1 +1,178 @@
-[]
+[
+ {
+  "award_value": null,
+  "buyer": "Oxfordshire County Council",
+  "categories": [
+   "Networks and connections"
+  ],
+  "change": "new",
+  "contract_end": "2027-10-04T23:59:59+01:00",
+  "contract_start": "2026-10-05T00:00:00+01:00",
+  "cpv": [
+   "45222000",
+   "45311000",
+   "45317200",
+   "45317300",
+   "65300000"
+  ],
+  "deadline": "",
+  "dynamic_market": false,
+  "engagement_deadline": "",
+  "first_seen": "2026-12-31T01:10:44+00:00",
+  "framework": false,
+  "future_notice_date": "",
+  "last_changed": "2026-12-31T01:10:44+00:00",
+  "match": "title or CPV",
+  "matched": [
+   "CPV 65300000"
+  ],
+  "notice_date": "2026-12-30T16:08:53Z",
+  "notice_id": "122695-2026",
+  "notice_type": "UK7",
+  "ocid": "ocds-h6vhtk-07dbe2",
+  "region": "UKJ14",
+  "stage": "Awarded",
+  "status": "Contract signed",
+  "summary": "Unmetered Electrical Supplies at A4130 Milton Heights Road development.",
+  "suppliers": [
+   "SOUTHERN ELECTRIC POWER DISTRIBUTION PLC"
+  ],
+  "tags": [
+   "award",
+   "contract"
+  ],
+  "tier": "core",
+  "title": "A4130 Milton Heights Unmetered Electrical Supplies",
+  "url": "https://www.find-tender.service.gov.uk/Notice/122695-2026",
+  "value": null
+ },
+ {
+  "award_value": null,
+  "buyer": "Leicestershire County Council",
+  "categories": [
+   "Net zero and energy services"
+  ],
+  "change": "new",
+  "contract_end": "2027-07-05T23:59:59+01:00",
+  "contract_start": "2027-03-18T00:00:00Z",
+  "cpv": [
+   "45232000"
+  ],
+  "deadline": "",
+  "dynamic_market": false,
+  "engagement_deadline": "",
+  "first_seen": "2026-12-31T01:10:44+00:00",
+  "framework": false,
+  "future_notice_date": "",
+  "last_changed": "2026-12-31T01:10:44+00:00",
+  "match": "title or CPV",
+  "matched": [
+   "Utilities"
+  ],
+  "notice_date": "2026-12-30T12:01:56Z",
+  "notice_id": "122632-2026",
+  "notice_type": "UK7",
+  "ocid": "ocds-h6vhtk-07dbb9",
+  "region": "UKF22",
+  "stage": "Awarded",
+  "status": "Contract signed",
+  "summary": "Electric diversion at Birch Tree roundabout for A511 MRN work. Direct award to the statutory undertaker for these works",
+  "suppliers": [
+   "National Grid Electricity Distribution (East Midlands) plc"
+  ],
+  "tags": [
+   "award",
+   "contract"
+  ],
+  "tier": "related",
+  "title": "A511 - Birch Tree - Electric Diversion - Stats/Utilities - National Grid",
+  "url": "https://www.find-tender.service.gov.uk/Notice/122632-2026",
+  "value": null
+ },
+ {
+  "award_value": null,
+  "buyer": "Newcastle City Council",
+  "categories": [
+   "Net zero and energy services"
+  ],
+  "change": "new",
+  "contract_end": "2027-12-28T23:59:59Z",
+  "contract_start": "2026-12-29T00:00:00Z",
+  "cpv": [
+   "72300000"
+  ],
+  "deadline": "",
+  "dynamic_market": false,
+  "engagement_deadline": "",
+  "first_seen": "2026-12-31T01:10:44+00:00",
+  "framework": false,
+  "future_notice_date": "",
+  "last_changed": "2026-12-31T01:10:44+00:00",
+  "match": "title or CPV",
+  "matched": [
+   "Energy"
+  ],
+  "notice_date": "2026-12-30T15:26:28Z",
+  "notice_id": "122680-2026",
+  "notice_type": "UK7",
+  "ocid": "ocds-h6vhtk-07dbd9",
+  "region": "UKC22",
+  "stage": "Awarded",
+  "status": "Contract signed",
+  "summary": "The procurement was for the provision of a form and supporting system to collect and verify residents' bank account details and confirm occupancy, enabling the delivery of the Government's £100 Household Energy Payment (HEP). The anticipated total contract value £57,711.50 excluding VAT for a 12-month period.",
+  "suppliers": [
+   "ASCENDANT SOLUTIONS LTD"
+  ],
+  "tags": [
+   "award",
+   "contract"
+  ],
+  "tier": "related",
+  "title": "009772 - Household Energy Payment System",
+  "url": "https://www.find-tender.service.gov.uk/Notice/122680-2026",
+  "value": null
+ },
+ {
+  "award_value": null,
+  "buyer": "Leicestershire County Council",
+  "categories": [
+   "Net zero and energy services"
+  ],
+  "change": "new",
+  "contract_end": "2027-08-14T23:59:59+01:00",
+  "contract_start": "2027-06-17T00:00:00Z",
+  "cpv": [
+   "45232000"
+  ],
+  "deadline": "",
+  "dynamic_market": false,
+  "engagement_deadline": "",
+  "first_seen": "2026-12-31T01:10:44+00:00",
+  "framework": false,
+  "future_notice_date": "",
+  "last_changed": "2026-12-31T01:10:44+00:00",
+  "match": "title or CPV",
+  "matched": [
+   "Utilities"
+  ],
+  "notice_date": "2026-12-30T15:50:12Z",
+  "notice_id": "122690-2026",
+  "notice_type": "UK7",
+  "ocid": "ocds-h6vhtk-07dbde",
+  "region": "UKF22",
+  "stage": "Awarded",
+  "status": "Contract signed",
+  "summary": "Gas diversion on Launde for A511 MRN work. Direct award to the statutory undertaker for these works",
+  "suppliers": [
+   "Cadent Gas Limited"
+  ],
+  "tags": [
+   "award",
+   "contract"
+  ],
+  "tier": "related",
+  "title": "A511 - Field Head - Gas Diversion - Stats/Utilities - Cadent",
+  "url": "https://www.find-tender.service.gov.uk/Notice/122690-2026",
+  "value": null
+ }
+]
