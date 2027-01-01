@@ -1,1 +1,69 @@
-[]
+[
+ {
+  "award_value": null,
+  "buyer": "NHMF (NPC) LIMITED",
+  "categories": [
+   "Energy data and management",
+   "Net zero and energy services"
+  ],
+  "change": "update",
+  "contract_end": "2031-01-20T23:59:59Z",
+  "contract_start": "2027-01-21T00:00:00Z",
+  "cpv": [
+   "71240000",
+   "71250000",
+   "71313000",
+   "71314200",
+   "71314300",
+   "71315100",
+   "71315200",
+   "71530000"
+  ],
+  "deadline": "",
+  "dynamic_market": false,
+  "engagement_deadline": "",
+  "first_seen": "2026-12-24T11:42:16+00:00",
+  "framework": true,
+  "future_notice_date": "",
+  "last_changed": "2027-01-01T12:57:11+00:00",
+  "match": "title or CPV",
+  "matched": [
+   "CPV 71314000",
+   "CPV 71314200",
+   "CPV 71314300"
+  ],
+  "notice_date": "2027-01-01T12:55:00Z",
+  "notice_id": "000001-2027",
+  "notice_type": "UK6",
+  "ocid": "ocds-h6vhtk-06af9d",
+  "region": "UKI63",
+  "stage": "Awarded",
+  "status": "Award announced",
+  "summary": "NHMF Frameworx on behalf of NHMF (NPC) members wishes to appoint a number of Consultancy Services, to two Frameworks, one for Direct Awards, and one for Mini-Competitions. The Frameworks are national covering England, Wales, Scotland and Northern Ireland with the ability to operate in specific geographical regions. This tranche of works will include lots for: Stock Condition Surveys Asset Management Consultancy (including Procurement consultancy. Strategy Support. Service reviews etc.,) Energy Performance Retrofit Consultancy",
+  "suppliers": [
+   "BUILDING ENERGY EXPERTS LTD",
+   "COTALITY U.K. LIMITED",
+   "CURRIE & BROWN UK LIMITED",
+   "FAITHORN FARRELL TIMMS LLP",
+   "GLEEDS LLP",
+   "KK DESIGN CONSULTANTS LTD",
+   "M Group Energy (AgilityEco Services) Ltd",
+   "MANTIS ENERGY LTD",
+   "NEW ENERGY AND BUILDING SERVICES SOLUTIONS LTD",
+   "PARCOR LTD",
+   "Pellings LLP",
+   "RAND ASSOCIATES CONSULTANCY SERVICES LIMITED",
+   "RAPLEYS LIMITED LIABILITY PARTNERSHIP",
+   "RETROFIT SERVICES (2035) UK LTD",
+   "SAVILLS (UK) LIMITED"
+  ],
+  "tags": [
+   "award",
+   "contract"
+  ],
+  "tier": "core",
+  "title": "Multi-Disciplinary Consultancy Services Tranche 1",
+  "url": "https://www.find-tender.service.gov.uk/Notice/000001-2027",
+  "value": null
+ }
+]
