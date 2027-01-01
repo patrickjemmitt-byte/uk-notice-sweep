@@ -1,63 +1,132 @@
 [
  {
   "award_value": null,
-  "buyer": "Kent County Council (t/a Laser)",
+  "buyer": "Leicestershire County Council",
   "categories": [
-   "Metering and data",
-   "Net zero and energy services",
-   "Energy supply (awareness only)"
+   "Net zero and energy services"
   ],
   "change": "new",
-  "contract_end": "2032-09-30T23:59:59+01:00",
-  "contract_start": "2026-10-02T00:00:00+01:00",
+  "contract_end": "2027-06-25T23:59:59+01:00",
+  "contract_start": "2027-04-05T00:00:00Z",
   "cpv": [
-   "09000000",
-   "09310000",
-   "09100000",
-   "09123000",
-   "71314000",
-   "71314100"
+   "45232000"
   ],
   "deadline": "",
   "dynamic_market": false,
   "engagement_deadline": "",
-  "first_seen": "2026-12-31T12:29:57+00:00",
-  "framework": true,
+  "first_seen": "2027-01-01T01:29:24+00:00",
+  "framework": false,
   "future_notice_date": "",
-  "last_changed": "2026-12-31T12:29:57+00:00",
+  "last_changed": "2027-01-01T01:29:24+00:00",
   "match": "title or CPV",
   "matched": [
-   "Meter Operation",
-   "Metering",
-   "unmetered",
-   "CPV 71314000",
-   "Supply of Gas",
-   "CPV 09310000",
-   "CPV 09123000",
-   "Supply of Electricity"
+   "Utilities"
   ],
-  "notice_date": "2026-12-31T10:02:01Z",
-  "notice_id": "122715-2026",
+  "notice_date": "2026-12-31T12:36:22Z",
+  "notice_id": "122742-2026",
   "notice_type": "UK7",
-  "ocid": "ocds-h6vhtk-05d93e",
-  "region": "UKJ46",
+  "ocid": "ocds-h6vhtk-07dbf9",
+  "region": "UKF22",
   "stage": "Awarded",
   "status": "Contract signed",
-  "summary": "This contract details notice records entry into the framework agreement by the following suppliers: Lot 1: nPower Commercial Gas Limited (Primary Supplier), entered into 1 October 2026; TotalEnergies Gas & Power Limited (Secondary Supplier), entered into 1 October 2026; EDF Energy Customers Limited (Secondary Supplier), entered into 1 October 2026 Lot 2: TotalEnergies Gas & Power Limited (Primary Supplier), entered into 1 October 2026 Lot 3: nPower Commercial Gas Limited, entered into 1 October 2026; EDF Energy Customers Limited, entered into 1 October 2026; CUB (UK) LTD, entered into 1 Octobe",
+  "summary": "Severn Trent diversion at Hoo Ash roundabout for A511 MRN work. Direct award to the statutory undertaker for these works.",
   "suppliers": [
-   "nPower Commercial Gas Limited",
-   "TotalEnergies Gas & Power Limited",
-   "EDF Energy Customers Limited",
-   "CUB (UK) LTD",
-   "Gridbeyond Limited"
+   "SEVERN TRENT WATER LIMITED"
   ],
   "tags": [
-   "awardUpdate",
-   "contractUpdate"
+   "award",
+   "contract"
   ],
-  "tier": "core",
-  "title": "28-32 Flexible Procurement and Supply of Gas and/or Electricity",
-  "url": "https://www.find-tender.service.gov.uk/Notice/122715-2026",
+  "tier": "related",
+  "title": "A511 - Hoo Ash - Water Diversion - Stats/Utilities - Severn Trent",
+  "url": "https://www.find-tender.service.gov.uk/Notice/122742-2026",
+  "value": null
+ },
+ {
+  "award_value": null,
+  "buyer": "Suffolk County Council",
+  "categories": [
+   "Net zero and energy services"
+  ],
+  "change": "new",
+  "contract_end": "2029-01-03T23:59:59Z",
+  "contract_start": "2027-01-04T00:00:00Z",
+  "cpv": [
+   "71314300",
+   "75100000"
+  ],
+  "deadline": "",
+  "dynamic_market": false,
+  "engagement_deadline": "",
+  "first_seen": "2027-01-01T01:29:24+00:00",
+  "framework": false,
+  "future_notice_date": "",
+  "last_changed": "2027-01-01T01:29:24+00:00",
+  "match": "title or CPV",
+  "matched": [
+   "CPV 71314300"
+  ],
+  "notice_date": "2026-12-31T13:52:49Z",
+  "notice_id": "122759-2026",
+  "notice_type": "UK7",
+  "ocid": "ocds-h6vhtk-07dc05",
+  "region": "UKH14",
+  "stage": "Awarded",
+  "status": "Contract signed",
+  "summary": "Suffolk County Council has awarded a contract for the provision of processing and evaluation of Warm Homes applications to validate eligibility to receive grant funding for energy efficiency improvements.",
+  "suppliers": [
+   "YORKSHIRE ENERGY SERVICES CIC"
+  ],
+  "tags": [
+   "award",
+   "contract"
+  ],
+  "tier": "related",
+  "title": "Warm Homes Eligibility Service",
+  "url": "https://www.find-tender.service.gov.uk/Notice/122759-2026",
+  "value": null
+ },
+ {
+  "award_value": null,
+  "buyer": "Leicestershire County Council",
+  "categories": [
+   "Net zero and energy services"
+  ],
+  "change": "new",
+  "contract_end": "2027-10-16T23:59:59+01:00",
+  "contract_start": "2027-06-28T00:00:00Z",
+  "cpv": [
+   "45232000"
+  ],
+  "deadline": "",
+  "dynamic_market": false,
+  "engagement_deadline": "",
+  "first_seen": "2027-01-01T01:29:24+00:00",
+  "framework": false,
+  "future_notice_date": "",
+  "last_changed": "2027-01-01T01:29:24+00:00",
+  "match": "title or CPV",
+  "matched": [
+   "Utilities"
+  ],
+  "notice_date": "2026-12-31T15:16:57Z",
+  "notice_id": "122770-2026",
+  "notice_type": "UK7",
+  "ocid": "ocds-h6vhtk-07dc0d",
+  "region": "UKF22",
+  "stage": "Awarded",
+  "status": "Contract signed",
+  "summary": "Diversion of low pressure gas main at rear of Morrisons to avoid sheet piling work for A511 MRN works. Direct award to the statutory undertaker for these works.",
+  "suppliers": [
+   "Cadent Gas Limited"
+  ],
+  "tags": [
+   "award",
+   "contract"
+  ],
+  "tier": "related",
+  "title": "A511 - Dualling - Gas Diversion - Stats/Utilities - Cadent",
+  "url": "https://www.find-tender.service.gov.uk/Notice/122770-2026",
   "value": null
  }
 ]
